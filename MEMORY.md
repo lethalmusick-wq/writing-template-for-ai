@@ -57,8 +57,8 @@ This is a two-stage book-writing project.
 - **Genre:** Sword & sorcery (dark, mature), standalone, no sequel hook
 - **Story bible:** complete in `story-bible/` (Phases 1-3 done). Start at `story-bible/00-README.md`. `story-bible/decisions-log.md` is the canon authority; `story-bible/consistency-report.md` lists open questions for the author.
 - **Story bible status:** complete; all author questions answered (decisions log A12-A22).
-- **Blueprint status:** Generated 2026-12-15 (`BOOK_BLUEPRINT.md`, all 12 sections, 56 chapters). **Awaiting author approval.** Do not draft prose until the author approves it.
-- **Stage 2 status:** Not started
+- **Blueprint status:** Approved by the author 2026-12-15 (`BOOK_BLUEPRINT.md`).
+- **Stage 2 status:** In progress. Drafted: ch 1 (3,224 words). Next: ch 2, "The Pike's Head." Running total: Movement I 3,224 / ~42,000; book 3,224 / ~175,500. Part divider `part-1.md` is in the manifest.
 - **Known decisions:**
   - Odo Scarrow (b. YC 267, 44) hunts Factor Agathe Brune of the Counting House, who collected his daughter Wenna on the Scarrow Note (signed YC 210). The red is the Lender's interest. Rule of Weight: only deliberate, clear-headed acts count toward a life's weight; red kills don't.
   - Story runs Day 1 to the Close (Day 73) of YC 311, with a coda on Days 74 and 81. 56 chapters in four movements of fourteen, about 175,000 words planned.

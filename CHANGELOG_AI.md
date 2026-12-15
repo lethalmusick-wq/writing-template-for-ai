@@ -12,6 +12,71 @@ HOW THIS FILE WORKS
 ### 2026-12-15 local — Claude Code
 
 Task:
+- Record the author's approval of BOOK_BLUEPRINT.md and draft Chapter 1, "The Lode" (Stage 2 begins).
+
+Selected agent team:
+- writing-fractal-scene-architect: chapter mapped as a circuit (hired guard nobody fears → paid off and seen).
+- writing-character-hierarchy: Odo dominant; Lieven and Piet tier 3; the steersman tier 4 (unnamed, one detail).
+- writing-prose-suppression: banned-word and em-dash sweep.
+- marketing-book-co-author: drafting in the voice-sample register.
+- Editorial: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor.
+
+Changes made:
+- BOOK_BLUEPRINT.md: approval checklist ticked; status line set to approved.
+- manuscript/chapters/ch01.md: Chapter 1 drafted (3,224 words).
+- manuscript/chapters/part-1.md: `## Part One — The Receipt`.
+- manuscript/manifest.md: part-1.md added before ch01.md.
+- story-bible/10-continuity-tracker.md: deleted a leftover copy of the old 40-chapter timeline (stale chapter numbers and days, with a broken table header) that sat under the correct 56-chapter timeline.
+- MEMORY.md: blueprint approved; Stage 2 progress.
+
+Files touched:
+- BOOK_BLUEPRINT.md
+- manuscript/chapters/ch01.md
+- manuscript/chapters/part-1.md
+- manuscript/manifest.md
+- story-bible/10-continuity-tracker.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+wc -w manuscript/chapters/ch01.md   # 3224
+# grep sweep for banned words and em dashes (one em dash, in the heading only)
+```
+
+Results:
+- Ch 1 inside the 2,000-4,000 rule (target ~3,500). One `###` heading. Two scene breaks.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor (as lenses).
+- Files reviewed: ch01.md against BOOK_BLUEPRINT.md §6 ch 1, the outline, the style guide, the continuity tracker.
+- Issues found and fixed: the reiver count didn't add to seven (reworked so the four first-minute kills plus three in the flat-boat make seven; he doesn't remember three); coins showed "the emperor's face" (the bible's coins are Crown side / Weigher side; now "the stamp"); an invented scale-sign gesture replaced with the fen custom of a hand flat on wet wood; "the axe his father's" removed (only the gully knife is his father's); two scene breaks inside the fight removed so a listener doesn't hear a scene change mid-red.
+- Issues deferred: none.
+
+Decisions made:
+- The old steersman (unnamed Mardle man) plants the fen saying "don't move, don't speak, let him go by"; Piet uses it and lives. Minor, not canon-changing.
+- The dead reivers include one of the two Crane brothers "from up Hennet way"; Frith Crane named as the survivor (seeds ch 8).
+- Odo "let him come": the spear wound is ambiguous on purpose (did he allow it?).
+- Lieven dismisses him at Gedge's Staithe ("I hired a guard. I'll hire another at the Staithe").
+
+Known issues:
+- None.
+
+Next recommended steps:
+- Draft ch 2, "The Pike's Head" (Day 1 night to Day 2; ~2,500; sex scene with Edda Sallis; ends on Hild's message).
+
+Notes for next agent:
+- Odo carries: 3 crowns from Lieven plus a few groats; spear wound right thigh, bound with a strip of shirt; eyes red for days; flask nearly empty. He hasn't eaten. He wants a drink and "the other hunger."
+- He knows the Crane brother is dead and Frith will want blood or silver.
+- The Pike's Head has a pike's head nailed over the door; peat smoke; huts on stilts.
+
+Canon mutation check: PASS. No canon changed. The tracker edit removes a stale duplicate and restores agreement with the outline.
+
+MEMORY.md update: needed — done (blueprint approved; Stage 2 progress).
+
+### 2026-12-15 local — Claude Code
+
+Task:
 - Generate `BOOK_BLUEPRINT.md` (Stage 1) from the completed story bible.
 
 Selected agent team:

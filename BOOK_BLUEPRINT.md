@@ -4,7 +4,7 @@
 >
 > **Source of truth:** `story-bible/`. This blueprint condenses the bible for drafting. If the two ever disagree, the bible wins (check `story-bible/decisions-log.md`, then `story-bible/10-continuity-tracker.md`), and both get fixed in the same session.
 >
-> **Status:** Stage 1 output. Awaiting author approval. No manuscript prose until the approval box at the end is ticked.
+> **Status:** Approved by the author, 2026-12-15. Stage 2 (drafting) cleared.
 
 ---
 
@@ -1014,8 +1014,8 @@ Every chapter must pass all six before it counts as done.
 
 ## Author approval
 
-- [ ] Blueprint reviewed
-- [ ] Changes requested and made
-- [ ] **Blueprint approved — Stage 2 cleared**
+- [x] Blueprint reviewed
+- [x] Changes requested and made (none requested)
+- [x] **Blueprint approved — Stage 2 cleared**
 
-Author sign-off: [Your name / date]
+Author sign-off: approved by the author in chat, 2026-12-15

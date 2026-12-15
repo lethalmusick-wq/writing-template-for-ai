@@ -29,6 +29,9 @@ Status key: **Canon** = locked by the author or built directly on a locked decis
 | A17 | **Violence explicit. Sex real and dirty: no love, no relationships, no love interest.** (Author, 2026-12-15.) Rules in the style guide. |
 | A18 | **Wenna's raised body** as the Lender's offer is within the rules (a walking corpse, not memory magic). (Author, 2026-12-15.) |
 | A19 | **Title:** *Red Interest*, confirmed. (Author, 2026-12-15.) |
+| A20 | **Four sex scenes** (ch 2, 19, 29, 42) is the right number. (Author, 2026-12-15.) |
+| A21 | **All 56 chapters stay.** No cuts to the new chapters. (Author, 2026-12-15.) |
+| A22 | **Frith Crane** is tied off in the coda (hanged at Hennet). (Author, 2026-12-15.) |
 
 ## B. Core canon (Draft unless the author has approved)
 

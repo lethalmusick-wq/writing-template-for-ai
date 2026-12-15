@@ -56,7 +56,8 @@ This is a two-stage book-writing project.
 - **Title:** Red Interest (confirmed by the author)
 - **Genre:** Sword & sorcery (dark, mature), standalone, no sequel hook
 - **Story bible:** complete in `story-bible/` (Phases 1-3 done). Start at `story-bible/00-README.md`. `story-bible/decisions-log.md` is the canon authority; `story-bible/consistency-report.md` lists open questions for the author.
-- **Blueprint status:** Not started. The author has answered the first round of open questions; three small ones remain in `story-bible/consistency-report.md`.
+- **Story bible status:** complete; all author questions answered (decisions log A12-A22).
+- **Blueprint status:** Not started. Next step: generate `BOOK_BLUEPRINT.md` from the bible when the author asks.
 - **Stage 2 status:** Not started
 - **Known decisions:**
   - Odo Scarrow (b. YC 267, 44) hunts Factor Agathe Brune of the Counting House, who collected his daughter Wenna on the Scarrow Note (signed YC 210). The red is the Lender's interest. Rule of Weight: only deliberate, clear-headed acts count toward a life's weight; red kills don't.

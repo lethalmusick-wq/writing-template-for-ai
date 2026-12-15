@@ -105,6 +105,12 @@ The chapter numbers in "Fixes made" above refer to the old 40-chapter outline. E
 
 ## Open questions for the author
 
-1. **Four sex scenes** (ch 2, 19, 29, 42), each with a different woman who appears once. More, fewer, or about right?
-2. **The new chapters.** Any you'd cut or change? The weakest candidates are 40 (Under the Dead) and 49 (Salt-Marks); both work but could fold into their neighbours if the book runs long.
-3. **Frith Crane** is a small loose end that Lieven ties off in the coda (hanged at Hennet). Fine, or would you rather leave the feud open?
+None. The author answered the last three on 2026-12-15 (decisions log A20-A22):
+
+| # | Question | Answer |
+|---|---|---|
+| 1 | Four sex scenes: right number? | Yes, four. |
+| 2 | Cut any new chapters? | No. All 56 stay. |
+| 3 | Frith Crane hanged in the coda? | Fine as is. |
+
+The bible is complete and has no open questions. Next: `BOOK_BLUEPRINT.md`, for the author's approval before drafting.

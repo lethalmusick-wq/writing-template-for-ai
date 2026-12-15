@@ -12,6 +12,55 @@ HOW THIS FILE WORKS
 ### 2026-12-15 local — Claude Code
 
 Task:
+- Record the author's answers to the last three open questions.
+
+Selected agent team:
+- None needed (recording decisions only).
+
+Changes made:
+- decisions-log.md: A20 (four sex scenes), A21 (all 56 chapters stay), A22 (Frith Crane hanged in the coda).
+- consistency-report.md: open questions closed.
+- MEMORY.md: bible complete, no open questions.
+
+Files touched:
+- story-bible/decisions-log.md
+- story-bible/consistency-report.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+# none
+```
+
+Results:
+- Story bible complete with no open questions.
+
+Editorial pass:
+- Agents used: none
+- Files reviewed: decisions-log.md, consistency-report.md
+- Issues found and fixed: none
+- Issues deferred: none
+
+Decisions made:
+- A20-A22, all confirming the bible as written.
+
+Known issues:
+- None.
+
+Next recommended steps:
+- Generate BOOK_BLUEPRINT.md from story-bible/ (using book_generator_prompt.md's structure) when the author asks, then get the author's approval before Stage 2.
+
+Notes for next agent:
+- The bible, not START_HERE.md, is the source for the blueprint. Chapter length 2,000-4,000 (A12); 56 chapters, about 175,000 words.
+
+Canon mutation check: PASS. No canon changed; answers confirm existing canon.
+
+MEMORY.md update: needed — done (bible status).
+
+### 2026-12-15 local — Claude Code
+
+Task:
 - Apply the author's answers to the Phase 3 open questions: chapter length 2,000-4,000 (about 3,000 average), book length 150,000-200,000, explicit violence, sex real and dirty with no love or relationships, and confirmations on the coda, the Quiet Night, Ebbe's death, Wenna's raised body and the title.
 
 Selected agent team:

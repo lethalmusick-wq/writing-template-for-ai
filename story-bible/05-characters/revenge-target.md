@@ -3,7 +3,7 @@
 **Pronunciation:** ah-GAHT BROON
 **Role:** revenge target; the Lender's chief human servant
 **Title:** Chief Factor of the Almonry of Nine Wells (the Counting House)
-**Status:** alive at the start. Killed by Odo at the Well-mouth, Day 73 (ch 38).
+**Status:** alive at the start. Killed by Odo at the Well-mouth, Day 73 (ch 54).
 
 ---
 
@@ -51,7 +51,7 @@ She doesn't think of it as cruelty. She thinks of it as **paying on time**, whic
 
 - **She's right about the sum.** If she fails, a city dies. She is the only person in the empire who has been holding the Lender down, and she has done it for thirty years.
 - **She holds herself to her own rules.** She collected her own son. She will not ask Odo for anything she wouldn't pay herself.
-- **She is honest.** In the parley (ch 34) she tells Odo exactly what she did, why, and what she'll do next. She doesn't beg, doesn't threaten, and doesn't lie.
+- **She is honest.** In the parley (ch 47) she tells Odo exactly what she did, why, and what she'll do next. She doesn't beg, doesn't threaten, and doesn't lie.
 - **She's a mirror.** She did the worst thing in her life with a clear head, for a reason she could defend, and she has lived with it by refusing to feel it. So has Odo. She refuses with a ledger. He refuses with a bottle.
 - **Her death makes things worse.** Killing her breaks the Close and starts the foreclosure. Odo knows that when he does it.
 
@@ -59,7 +59,7 @@ She doesn't think of it as cruelty. She thinks of it as **paying on time**, whic
 
 She can't see his face. She sees his figures, and they are the heaviest she has ever seen on a living man. Interest paid in the red: enormous. Weight by will: Tallow Cross, 294 by sale, and growing. She's fascinated, in her dry way. In the parley she tells him so: "I can't see your face, Master Scarrow. I see a very large number."
 
-She uses him from Day 6 on. After he kills Vasse's hired men at the Gibbet and Eel, she writes to Vasse (the letter Odo finds on Day 31): let the father run, every red day pays the Scarrow interest and the House's arrears, take the boy, bring the father in at the Close.
+She uses him from Day 6 on. After he kills Vasse's hired men at the Gibbet and Eel, she writes to Vasse (the letter Sarrette reads to Odo on Day 30): let the father run, every red day pays the Scarrow interest and the House's arrears, take the boy, bring the father in at the Close.
 
 ## Voice
 
@@ -80,10 +80,11 @@ Sample lines:
 | Beat | Ch | Day |
 |---|---|---|
 | Offstage: signs Wenna's writ; letter to Vasse changing strategy | — | Day -16, Day 7 |
-| Her letter found; Odo understands he's being used | 20 | 31 |
-| Parley on the Moot Steps under truce | 34 | 62 |
-| The Close: presides in the Undercroft, Cazal begins to sign | 37 | 73 |
-| Killed by Odo, sober, with her own receipt spike, before Cazal finishes signing | 38 | 73 |
-| Her corpse becomes the Lender's mouth | 38-39 | 73 |
+| Her letter read; Odo understands he's being used | 27 | 30 |
+| Her note on the Tally Stick door: *Five days, Master Scarrow. Your figures are unchanged.* | 49 | 68 |
+| Parley on the Moot Steps under truce | 47 | 62 |
+| The Close: presides in the Undercroft, Cazal begins to sign | 53 | 73 |
+| Killed by Odo, sober, with her own receipt spike, before Cazal finishes signing | 54 | 73 |
+| Her corpse becomes the Lender's mouth | 54-55 | 73 |
 
 **Her death:** Odo puts the receipt spike through her eye at the Well-mouth. She sees it coming as a number changing. Her last words are a correction: "You will be short." He isn't. That kill was the last of the weight he needed.

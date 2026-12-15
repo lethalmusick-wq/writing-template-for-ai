@@ -47,11 +47,12 @@ On the page:
 
 ### 3. Appetite
 
-Odo loves the thing that is destroying him, twice over: the red and the drink. The Lender is appetite with a ledger. Every warlord wants more than he can hold.
+Odo loves the thing that is destroying him, twice over: the red and the drink. Women he pays for are the same hunger with nowhere better to go. The Lender is appetite with a ledger. Every warlord wants more than he can hold.
 
 On the page:
 - Odo laughs in the red and is hungry afterward, and the hunger is not for food.
 - His hands shake in the morning and steady at the first cup.
+- He pays for women the way he pays for drink, and it fills him exactly as much. No love, no one twice.
 - The Lender's last offer is not power. It offers Odo all the killing he wants, forever, with nobody left to judge it.
 - The Fasting Man's Lean Men, who never eat while the villages around them starve.
 
@@ -86,6 +87,7 @@ On the page:
 - Let a horror land fully for one beat: a paragraph, a line of dialogue, an image held still. Then move. Never wallow, and never come back to it just to remind the reader it was bad.
 - The worst things (Wenna's body, the Lees default, Ebbe's death, the Quiet Night) each get one undiluted moment on the page, then the consequences carry them.
 - Sexual violence can exist in this world's history (the sack of Tallow Cross), but it is never shown on the page and never used as a plot device for a character's pain.
+- **Sex** is on the page, real and dirty: adult, paid or traded, physical, never romantic. There is no love interest and no relationship. Rules in the style guide.
 - Children die in this book. It happens off the page or in a single plain sentence, never as spectacle.
 - Cruelty must always cost or change something. If a cruel moment could be cut without changing anything, cut it.
 

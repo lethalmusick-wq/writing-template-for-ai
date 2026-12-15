@@ -4,10 +4,10 @@ Four human servants and pact-holders Odo faces, besides Brune. Each has a differ
 
 | Agent | Method | Threat | Fate | Ch |
 |---|---|---|---|---|
-| Doucette Vasse | Tracking and dunning | She always knows where he is, and she can make him bleed | Drops dead in front of him, collected as collateral when he kills her mother | 4-17 |
-| Mother Isaure Vasse | Mass cures | Killing her kills eleven hundred people | Killed by Odo, sober, in her chapel | 16-17 |
-| Aubert Cazal | Army, politics, borrowed luck | No missile can touch him, he knows Odo's secret, and he's about to be emperor | Killed by Odo in the red at the Well-mouth | 23-24, 37-38 |
-| Rainald Quarrie | The Bailiff who can't die | Can't be killed by wounds; commands the Tellers | Hacked apart, carried as a talking head, dies when Odo burns his note | 25-33 |
+| Doucette Vasse | Tracking and dunning | She always knows where he is, and she can make him bleed | Drops dead in front of him, collected as collateral when he kills her mother | 6-24 |
+| Mother Isaure Vasse | Mass cures | Killing her kills eleven hundred people | Killed by Odo, sober, in her chapel | 22-24 |
+| Aubert Cazal | Army, politics, borrowed luck | No missile can touch him, he knows Odo's secret, and he's about to be emperor | Killed by Odo in the red at the Well-mouth | 32-34, 53-54 |
+| Rainald Quarrie | The Bailiff who can't die | Can't be killed by wounds; commands the Tellers | Hacked apart, carried as a talking head, dies when Odo burns his note | 35-46 |
 
 ---
 
@@ -35,11 +35,11 @@ Four human servants and pact-holders Odo faces, besides Brune. Each has a differ
 
 **Her arc and fate:**
 - **Day -15:** takes Wenna from Fulmere.
-- **Day 4 (ch 4):** comes back for Hild, Ebbe and Odo with eight hired men. Duns Odo; it brings up the red, and he kills two of her men before the dyke breaks it. She takes Hild.
-- **Day 8 (ch 8):** oversees Hild's collection at the Sump at Harl. Escapes on horseback.
+- **Day 4 (ch 6):** comes back for Hild, Ebbe and Odo with eight hired men. Duns Odo; it brings up the red, and he kills two of her men before the dyke breaks it. She takes Hild.
+- **Day 8 (ch 11):** oversees Hild's collection at the Sump at Harl. Escapes on horseback.
 - **Day 7 offstage:** receives Brune's letter changing the plan (let the father run; take the boy; bring the father in at the Close).
-- **Day 24 (ch 16-17):** at her mother's hospital at Lees during the raid. Odo corners her in the chapel and makes her watch him kill her mother.
-- **Death (ch 17):** when Isaure dies, Isaure's note defaults, and its collateral is collected at once: the eleven hundred cured, and Doucette. She is standing in front of Odo, crossbow half-raised, and she simply sits down on the chapel floor and smiles. He never gets to kill the woman who took Wenna. Brune's letter is in her satchel.
+- **Days 23-24 (ch 22-24):** rides home to Lees at dusk on Day 23 and feels Odo across a field through the ink of his note. At her mother's hospital during the raid, Odo corners her in the chapel and makes her watch him kill her mother.
+- **Death (ch 24):** when Isaure dies, Isaure's note defaults, and its collateral is collected at once: the eleven hundred cured, and Doucette. She is standing in front of Odo, crossbow half-raised, and she simply sits down on the chapel floor and smiles. He never gets to kill the woman who took Wenna. Brune's letter is in her satchel.
 
 ---
 
@@ -65,7 +65,9 @@ Four human servants and pact-holders Odo faces, besides Brune. Each has a differ
 **Voice:** warm, slow, country Corlish. Calls everyone "my duck."
 - "Kill me and they all go down, my duck. Every one. You'll be weighed for it."
 
-**Fate (ch 17, Day 24):** Odo kills her **sober**, deliberately, with his gully knife, in front of her daughter, to make Doucette watch, the way she made him watch Hild go down at Harl. Isaure's death defaults her note. Across the Hollow Shires, **eleven hundred** people die quiet within the hour: three hundred in the Grey House around him, hundreds in Cazal's camps, some in the Margravine's. Doucette among them. It's the moment the Lender wakes from stirring to waking.
+**The day before (ch 22, Day 23):** Odo walks into the Grey House as a plague-pilgrim. Isaure touches his face, knows him by what he owes ("You're not sick, my duck. You're owed"), and doesn't call the guard. She has decided the House's quarrels are not hers, and she won't be the one to start the killing in her own house.
+
+**Fate (ch 24, Day 24):** Odo kills her **sober**, deliberately, with his gully knife, in front of her daughter, to make Doucette watch, the way she made him watch Hild go down at Harl. Isaure's death defaults her note. Across the Hollow Shires, **eleven hundred** people die quiet within the hour: three hundred in the Grey House around him, hundreds in Cazal's camps, some in the Margravine's. Doucette among them. It's the moment the Lender wakes from stirring to waking.
 
 This counts toward Odo's weight. He did it with a clear head.
 
@@ -91,18 +93,18 @@ This counts toward Odo's weight. He did it with a clear head.
 **Distinct threat:**
 - An army (2,500, including 300 Lean Men).
 - He can't be shot, which makes him the one commander on any field who can ride the front line safely.
-- **He knows about the gate.** He can destroy Odo's reputation with one sentence, and he does, to Odo's face (ch 24).
+- **He knows about the gate.** He can destroy Odo's reputation with one sentence, and he does, to Odo's face (ch 34).
 - He'll be emperor if the Close goes Brune's way.
 
 **Voice:** dry, educated, amused. Calls Odo "the gate-man" or "Sergeant."
 - "Forty crowns. I'd have paid sixty, Sergeant. You never did learn to bargain."
 
 **Arc and fate:**
-- **Ch 23 (Day 40):** Kettle Ford. Rides the front line untouched by bolts. Odo, in the red, nearly reaches him; Cazal's household knights die in the way. The Margravine's betrayal hands Odo to him.
-- **Ch 24 (Day 41):** visits Odo in chains. Tells him the Margravine sold him. Mocks him with the gate.
-- **Ch 36 (Day 71):** enters Corl with 3,000 men as "Protector" (his field army, filled out from the Morel garrison after Kettle Ford).
-- **Ch 37 (Day 73):** at the Close in the Undercroft. Begins to sign the assumption of the First Note.
-- **Death (ch 38, Day 73):** after Odo kills Brune, Cazal's guards and the Tellers go for Odo. Odo goes red by choice. Cazal's grant covers nothing held in a hand. Odo kills him at the Well-mouth with his hands and a Teller's falchion, in the red. The kill doesn't count toward Odo's weight. Cazal's note defaults; the people of Morel die quiet that night.
+- **Ch 32-33 (Day 40):** Kettle Ford. Rides the front line untouched by bolts. Odo, in the red, nearly reaches him; Cazal's household knights die in the way. The Margravine's betrayal hands Odo to him.
+- **Ch 34 (Day 41):** visits Odo in chains. Tells him the Margravine sold him. Mocks him with the gate.
+- **Ch 51 (Day 71):** enters Corl with 3,000 men as "Protector" (his field army, filled out from the Morel garrison after Kettle Ford).
+- **Ch 53 (Day 73):** at the Close in the Undercroft. Begins to sign the assumption of the First Note.
+- **Death (ch 54, Day 73):** after Odo kills Brune, Cazal's guards and the Tellers go for Odo. Odo goes red by choice. Cazal's grant covers nothing held in a hand. Odo kills him at the Well-mouth with his hands and a Teller's falchion, in the red. The kill doesn't count toward Odo's weight. Cazal's note defaults; the people of Morel die quiet that night.
 
 ---
 
@@ -131,17 +133,17 @@ This counts toward Odo's weight. He did it with a clear head.
 - After: "Mind the steps. I've only got the one ear that works."
 
 **Arc and fate:**
-- **Ch 25 (Day 44):** arrives at Cazal's camp to take custody of Odo, with twelve Tellers. Has made a bargain with Ebbe in Brune's name.
-- **Ch 26 (Days 45-47):** the prison wagon to Corl.
-- **Ch 27 (Day 47):** Odo breaks out in the red and hacks him to pieces. He doesn't die. His head keeps talking.
-- **Ch 28-33:** Odo carries the head in a sack. Quarrie, in agony, offers a deal: carry him into Corl and he'll show Odo a way into the archive that isn't a door, in exchange for Odo burning his note. On the way he tells Odo what the Tellers' notes mean (their families die when they do) and, in the archive, how to read Odo's weight in the Ledger.
-- **Death (ch 33, Day 61):** Odo keeps the bargain and burns Quarrie's note. Every wound in twenty-one years lands at once. The head dies in a second, and the face is unrecognizable. His sister's household dies quiet that night across the city; Quarrie knew they would and asked anyway.
+- **Ch 35 (Day 44):** arrives at Cazal's camp to take custody of Odo, with twelve Tellers. Has made a bargain with Ebbe in Brune's name.
+- **Ch 36 (Days 45-47):** the prison wagon to Corl.
+- **Ch 37 (Day 47):** Odo breaks out in the red and hacks him to pieces. He doesn't die. His head keeps talking.
+- **Ch 38-46:** Odo carries the head in a sack. Quarrie, in agony, offers a deal: carry him into Corl and he'll show Odo a way into the archive that isn't a door, in exchange for Odo burning his note. On the way he tells Odo what the Tellers' notes mean (their families die when they do); on the road he could give Odo up to a Teller patrol and doesn't; under the city he explains the Ford-Father; and, in the archive, he shows how to read Odo's weight in the Ledger.
+- **Death (ch 46, Day 61):** Odo keeps the bargain and burns Quarrie's note. Every wound in twenty-one years lands at once. The head dies in a second, and the face is unrecognizable. His sister's household dies quiet that night across the city; Quarrie knew they would and asked anyway.
 
 ---
 
 ## Lesser servants of the House
 
-- **Tellers:** about 300 armed guards in grey, each a debtor on a service note whose collateral is their own family. They fight hard because if they die their families die too. Odo kills five at the Water-Chain (ch 11), six in the wagon camp (ch 27), four in the archive (ch 33), and more at the Close (ch 38).
-- **Notaries:** witness collections, read writs, stitch receipts. **Notary Fabien Lisle** reads Hild's writ at Harl and is killed by Odo, by hand, sober (ch 8).
+- **Tellers:** about 300 armed guards in grey, each a debtor on a service note whose collateral is their own family. They fight hard because if they die their families die too. Odo kills five at the Water-Chain (ch 15), six in the wagon camp (ch 37), four in the archive (ch 46), and more at the Close (ch 54).
+- **Notaries:** witness collections, read writs, stitch receipts. **Notary Fabien Lisle** reads Hild's writ at Harl and is killed by Odo, by hand, sober (ch 11).
 - **Factors:** eleven besides Brune. None appear on the page except at the Close, where three stand in the Undercroft.
-- **Garm Ostler:** captain of Vasse's eight hired men at Fulmere (ch 4), a Corlish bounty-man. Of the eight: two die at Fulmere (ch 4); Ostler and three more die at the Gibbet and Eel (ch 6), Ostler and two by Odo sober and one by Ebbe; two ride on with Vasse to Harl, where Odo kills one and the other escapes with her (ch 8).
+- **Garm Ostler:** captain of Vasse's eight hired men at Fulmere (ch 6), a Corlish bounty-man. Of the eight: two die at Fulmere (ch 6); Ostler and three more die at the Gibbet and Eel (ch 9), Ostler and two by Odo sober and one by Ebbe; two ride on with Vasse to Harl, where Odo kills one and the other escapes with her (ch 11).

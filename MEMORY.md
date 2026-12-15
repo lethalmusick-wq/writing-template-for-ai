@@ -45,19 +45,22 @@ This is a two-stage book-writing project.
 - Hard limits include: no song/sound magic, no memory magic (flag first if ever needed), no chosen ones or prophecies, no cheap redemption, no tidy curse cure, no generic fantasy names, no modern slang or therapy-speak, no casual magic, no evil-empire-vs-rebels setup.
 - Process: Phase 1 pitches → author chooses → Phase 2 builds `story-bible/` file by file → Phase 3 consistency pass and report.
 - Answer first, explanation after.
+- **Red Interest chapter length (author, 2026-12-15):** at least 2,000 words, about 3,000 on average, never more than 4,000. This overrides the no-minimum, no-maximum default in `.ai/rules/book-length-and-pacing.md` for this book. Vary lengths inside the range.
+- **Red Interest book length:** 150,000-200,000 words.
+- **Content:** explicit violence. Sex is real and dirty, with no love, no relationships and no love interest (rules in `story-bible/09-style-guide.md`).
 
 ---
 
 ## Active project
 
-- **Title:** Red Interest (working title; author chose Pitch 1)
+- **Title:** Red Interest (confirmed by the author)
 - **Genre:** Sword & sorcery (dark, mature), standalone, no sequel hook
 - **Story bible:** complete in `story-bible/` (Phases 1-3 done). Start at `story-bible/00-README.md`. `story-bible/decisions-log.md` is the canon authority; `story-bible/consistency-report.md` lists open questions for the author.
-- **Blueprint status:** Not started. Waits on the author's review of the bible and answers to the open questions.
+- **Blueprint status:** Not started. The author has answered the first round of open questions; three small ones remain in `story-bible/consistency-report.md`.
 - **Stage 2 status:** Not started
 - **Known decisions:**
   - Odo Scarrow (b. YC 267, 44) hunts Factor Agathe Brune of the Counting House, who collected his daughter Wenna on the Scarrow Note (signed YC 210). The red is the Lender's interest. Rule of Weight: only deliberate, clear-headed acts count toward a life's weight; red kills don't.
-  - Story runs Day 1 to the Close (Day 73) of YC 311, with a coda on Days 74 and 81. 40 chapters in four movements, about 80,000 words planned.
+  - Story runs Day 1 to the Close (Day 73) of YC 311, with a coda on Days 74 and 81. 56 chapters in four movements of fourteen, about 175,000 words planned.
   - Close third, past tense, single POV (Odo) except the chapter 40 coda (Saul Rook).
   - Ending: Odo kills Brune sober, signs the First Note and pays it in full with himself. Every door shuts. Fulmere is spared. About 9,000 die in Corl first.
 - **Public template repository:** https://github.com/hottweelz/writing-template-for-ai

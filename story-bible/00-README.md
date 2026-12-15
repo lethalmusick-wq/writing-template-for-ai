@@ -12,7 +12,8 @@
 | **Antagonist** | The Lender Below, an old and patient power in the wells under the capital that lends anything and always collects. Its broker, Factor Agathe Brune, is Odo's revenge target. |
 | **Setting** | The Aumery Empire in YC 311: a late-medieval realm three centuries old, broken by plague, civil war and debt, from the fens of the Mardle to the capital at Corl. |
 | **Tone** | Pulp sword-and-sorcery momentum and appetite, told straight, in a world where everyone owes and nobody is safe. |
-| **Form** | Standalone novel, about 80,000 words, 40 chapters, close third person past tense on Odo, with a short coda from another point of view. |
+| **Form** | Standalone novel, about 175,000 words in 56 chapters of 2,000 to 4,000 words, close third person past tense on Odo, with a coda from another point of view. |
+| **Content** | Explicit violence. Sex on the page, real and dirty, with no love and no love interest. |
 
 ## How to use this bible
 
@@ -35,7 +36,7 @@
 | `04-the-bloodline-curse.md` | The Scarrow red: where it came from, how it feels, its rules, how it has worsened down five generations, and how it changes across the book. Spoilers. |
 | `06-locations.md` | Fifteen key places, each with its look, smell, history, dangers and story use. |
 | `07-bestiary.md` | Beasts, sicknesses and sorcerous things, each with ecology, sensory signature and weakness. |
-| `09-style-guide.md` | Point of view, prose rules, how to write the rage, the drinking, sorcery, combat and dialogue, plus swears, oaths and banned words. |
+| `09-style-guide.md` | Point of view, prose rules, chapter length, how to write the rage, sex, the drinking, sorcery, combat and dialogue, plus swears, oaths and banned words. |
 | `10-continuity-tracker.md` | Master timeline, status of every named character, Odo's wounds, who knows what and when, coin, weapons and open pact terms. Spoilers. |
 | `11-glossary-and-naming.md` | Naming conventions for each culture with ten example names, and a glossary of every invented term with pronunciations. |
 
@@ -65,7 +66,7 @@
 | File | What it holds |
 |---|---|
 | `SPOILERS-plot-spine.md` | The structure, the whole story from start to finish, how revenge and the power fuse, what it costs, and why the ending isn't a cheap redemption. |
-| `SPOILERS-chapter-outline.md` | Forty chapters in four movements, each with its day, place, events, conflict, combat, rage beats and hook. |
+| `SPOILERS-chapter-outline.md` | Fifty-six chapters in four movements, each with its day, place, target length, events, conflict, combat, rage beats and hook. |
 
 ### Outside this folder
 

@@ -4,14 +4,14 @@ Eight creatures and horrors: three natural, five sorcerous. Nothing cute, and no
 
 | Name | Kind | Chapters |
 |---|---|---|
-| Blackmouths | Natural | 1, 5 |
-| Pit-dogs | Natural | 13, 26, 27 |
+| Blackmouths | Natural | 1, 7 |
+| Pit-dogs | Natural | 18, 36, 37 |
 | The Grey Sweat | Natural (disease) | throughout |
-| Wellbreath | Sorcerous (the Lender) | 8, 18 onward, 30-39 |
-| Duns | Sorcerous (the Lender) | 20, 36, 38 |
-| Lean Men | Sorcerous (the Fasting Man) | 23, 24 |
-| Keepers | Sorcerous (the Drover) | 10 |
-| The Mere-Wife | Sorcerous (a fen demon) | 3, 4 |
+| Wellbreath | Sorcerous (the Lender) | 11, 25 onward, 41-55 |
+| Duns | Sorcerous (the Lender) | 28, 48, 51, 54 |
+| Lean Men | Sorcerous (the Fasting Man) | 31-34 |
+| Keepers | Sorcerous (the Drover) | 14 |
+| The Mere-Wife | Sorcerous (a fen demon) | 5, 6 |
 
 ---
 
@@ -63,7 +63,7 @@ Eight creatures and horrors: three natural, five sorcerous. Nothing cute, and no
 - **How it kills:** it doesn't kill. It delivers. At the door, the debtor is collected.
 - **How it's stopped:** Duns don't bleed, so they don't bring up the red, and Odo has to fight them sober and frightened. Cutting a Dun to pieces doesn't stop the pieces. **Cutting out the receipt from its palm, or severing that hand,** ends it; the body drops like any corpse. Collateral-Duns (without receipts) stop if the head is taken off. Or: get the debtor away from all doors, and the Dun walks forever, never arriving.
 - **Where they live:** near doors. In the Hollow Shires after Day 31. In Corl's streets in the last week before the Close.
-- **Story use:** Sarrette's death (Day 31). Corl's nights before the Close (ch 36), when Odo fights one sober. At the Close, the Lender's mouth.
+- **Story use:** Sarrette's death (Day 31). Corl's nights before the Close (ch 51), when Odo fights one sober. At the Close, the Lender's mouth.
 
 ## 6. Lean Men
 **Kind:** sorcerous: pact-holders of the Fasting Man (humans, transformed by the price)
@@ -83,7 +83,7 @@ Eight creatures and horrors: three natural, five sorcerous. Nothing cute, and no
 - **How it kills:** a crew that won't break. A dead boarding party that finishes the boarding.
 - **How it's stopped:** wait a night and a day. Or break their bodies so they physically can't carry out the order: smash the oars, take the legs.
 - **Where they live:** on Bracke's galleys and in Grevel.
-- **Story use:** one image (Day 11, ch 10). Bracke's war-galley passes Lieven's barge going downstream from Corl, rowed in perfect time by dead men, with a gull standing on one oarsman's head. It tells the reader in one picture that the world's other powers are just as bad, and that Bracke is coming to bid for the crown.
+- **Story use:** one image (Day 12, ch 14). Bracke's war-galley passes Lieven's barge going downstream from Corl, rowed in perfect time by dead men, with a gull standing on one oarsman's head. It tells the reader in one picture that the world's other powers are just as bad, and that Bracke is coming to bid for the crown.
 
 ## 8. The Mere-Wife of Fulmere
 **Kind:** sorcerous: a fen demon born of centuries of drownings

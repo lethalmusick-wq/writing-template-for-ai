@@ -75,6 +75,71 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 
 | Day | Ch | Event |
 |---|---|---|
+| 1 | 1 | Reivers at the Lode. Red #1. Lieven pays Odo off. |
+| 1 (night) | 2 | The Pike's Head. Edda Sallis. Sleeps fourteen hours. |
+| 2 | 2-3 | Carter's message. Hild buries Wenna. Odo walking the droves. |
+| 3 | 3 | Odo reaches Fulmere at night |
+| 4 (dawn) | 4 | Opens the grave; the receipt. **Plot turn 1.** |
+| 4 (day) | 5 | Fulmere: the reeve, Gyth Pymm. Hild cleans his thigh. The mere at dusk. |
+| 4 (night) | 6 | Vasse's attack. Red #2, broken by the dyke. Hild taken. |
+| 5 | 7 | Pursuit on the droves. Blackmouth on Ebbe. |
+| 5 (night)-6 | 8 | The sluice-house. Frith Crane. One reiver knifed sober. Most of a day lost. |
+| 6 (night) | 9 | The Gibbet and Eel. Ostler and three men dead. Ebbe's first kill. |
+| 7 | 10 | Sarrette explains. Night march to Harl. Brune's letter to Vasse written in Corl. |
+| 8 (dawn) | 11 | **Hild collected** at the Sump. Notary Lisle killed. Vasse escapes. |
+| 8-9 | 12 | Hild buried at Harl. Sarrette reads the writ. |
+| 10-11 | 13 | Walk to Saltey Hithe. Lieven agrees to two crowns and terms. |
+| 12 | 14 | Upriver. Bracke's dead-rowed galley. Corl in sight. Night at the Chain. |
+| 13 | 15 | **The Water-Chain.** Odo drinking since dawn. Red #3. Five Tellers dead. **Piet dead.** |
+| 14 | 15-16 | Fleeing upriver |
+| 15 | 16 | Ashore at Wethercote. **Lieven walks away.** |
+| 16 | 16 | Muster. Bond of service. Meets Tegen. |
+| 17-18 | 17 | March into the Hollow Shires. Odo dry. |
+| 19 (night) | 18 | Pit-dogs at the abandoned village. Odo holds the red off by stillness. |
+| 20 | 18-19 | On to Sedgebrook. The hanged sorcerer. |
+| 21 | 19-20 | First drink in four days; Cass Dyer. **The Margravine** at night. |
+| 22 | 21 | **Tallow Cross.** Aldo Prest. Odo gives him all his money. |
+| 23 | 22 | **Odo and Ebbe inside the Grey House as pilgrims.** Isaure knows him. Doucette arrives at dusk. |
+| 24 (night) | 23-24 | **Lees raid.** Isaure killed. **Eleven hundred** collected, the girl from the corridor among them. Doucette dies. **Ebbe's first red.** The Lender wakes. |
+| 25-26 | 25 | Aftermath. Wells breathing. Sarrette's black nosebleed. Back to Sedgebrook. |
+| 27-28 | 26 | To Brackenden. Ambush. Red #4. **Tegen walks away.** Odo's first black nosebleed. |
+| 29-30 | 27 | **MIDPOINT (1).** Brune's letter read at Brackenden. |
+| 31 | 28 | **MIDPOINT (2).** Odo decides to hunt. **Sarrette taken by a Dun** (the girl from the corridor). First Dun. |
+| 32-36 | 29 | Sedgebrook. Drinks on Griet Doorn's tally. The Margravine's plan. |
+| 36 (night) | 29 | Ebbe slips away |
+| 37 | 30 | Tallow Cross. Prest tells Ebbe everything. |
+| 38-39 | 31 | Back to Sedgebrook; march to Kettle Ford. Council of war. Ebbe stays with the baggage. |
+| 40 | 32-33 | **Kettle Ford.** Red #5. Margravine betrays him. Captured. Axe taken as evidence. |
+| 41 | 34 | Cazal visits. Ebbe walks into camp. |
+| 42-44 | 35 | Ebbe's bargain. **Quarrie arrives** (Day 44). |
+| 45-47 | 36 | Prison wagon east. Broken axle at Ashby Fold (Day 46). |
+| 47 (night) | 37 | **Ashby Fold.** Red #6. Six Tellers dead. Quarrie dismembered. **Ebbe killed by Odo.** |
+| 48 | 38 | Ebbe buried with the long axe |
+| 48-50 | 38 | Odo drinks in the cellar with Quarrie's head |
+| 51-53 | 39 | Walk to Corl. Teller patrol on Day 52; the head stays quiet. Rook at the Lime Fields. |
+| 53 (night) | 40 | Smuggled in under the dead |
+| 54-55 | 41 | Corl. Moot Steps. Odo's name posted. The Tally Stick; Bett. |
+| 56 | 42 | The Rag Fair. Tellers break a bread riot. Nell Tanner; the near-red. Palace servant at the door. |
+| 57 | 43 | **Perrin.** Full Payment; Weight. |
+| 58 | 44 | Pays Rook for the cisterns |
+| 59-61 | 44 | Under Corl. The Ford-Father's shrine. |
+| 61 (night) | 45 | The archive. The Ledger. Odo's weight. |
+| 61 (night) | 46 | Red #7. Four Tellers dead. Archive fire. Quarrie's note burned; **Quarrie dies.** Scarrow Note taken. |
+| 62 | 47 | **Parley with Brune** at noon |
+| 63-67 | 48 | The dry week begins |
+| 68 | 49 | Joris Vos and the salt-marks. Refused. |
+| 69 | 49-50 | Brune's note on the door: *Five days.* Odo goes back to Perrin. |
+| 69-70 | 50 | Perrin's first beer. Cazal camped at the West Gate (night of 70). |
+| 71 | 51 | Cazal enters Corl. Bracke's galley arrives. |
+| 72 | 51 | Odo fights a Dun for Bett. **Perrin dies** at night. |
+| 73 (day) | 52 | Odo climbs all forty-one Moot Steps. Gives up his blades at the doors. |
+| 73 (sundown) | 53 | **The Close** begins |
+| 73 (night) | 54 | **Brune killed.** Red #8. **Cazal killed.** First Note defaults. Foreclosure. The Lender speaks. |
+| 73-74 (to dawn) | 55 | Odo signs and pays in full. **Every door shuts. Odo goes down.** |
+| 74 | 56 | Rook carts the dead. The Undercroft. |
+| 81 | 56 | Lieven's barge brings news: Frith Crane hanged; Fulmere is fine. |
+
+---|---|---|
 | 1 | 1 | Reivers at the Lode. Red #1. Carter's message. |
 | 2 | 2 | Hild buries Wenna. Odo walking the droves. |
 | 3 | 2 | Odo reaches Fulmere at night |
@@ -151,10 +216,16 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 | Piet | Dead | 13 | Odo's axe, in the red | the Ambry |
 | Notary Fabien Lisle | Dead | 8 | Odo's hands | Harl |
 | Garm Ostler | Dead | 6 | Odo, sober | Gibbet and Eel |
+| Frith Crane's reiver (unnamed) | Dead | 5-6 | Odo's gully knife, sober | the sluice-house |
+| The grey-nailed girl of Lees | Dead | 24 | Collected as Isaure's collateral; walks as the Dun that takes Sarrette, Day 31 | Brackenden |
+| Frith Crane | Dead | before 81 | Hanged at Hennet for reiving | Hennet |
 | Lieven Hellinck | Alive | — | Walked away Day 15; cameo Day 81 | the Ambry |
 | Tegen Bryok | Alive | — | Walked away Day 28 | gone home to the Tors (offstage) |
 | Margravine Sibille Ancrel | Alive | — | Betrayed Odo Day 40 | the Wardmarch |
 | Aldo Prest | Alive | — | Spared twice | Tallow Cross |
+| Cobb Fenby, Tibb Fenby, Gyth Pymm | Alive | — | Fulmere spared | Fulmere |
+| Edda Sallis, Cass Dyer, Griet Doorn, Nell Tanner | Alive | — | One scene each | Pike's Head; Sedgebrook (two); the Rag Fair |
+| Joris Vos | Alive | — | Leaves on Bracke's galley at dawn, Day 74 | downriver to Grevel |
 | Saul Rook | Alive | — | Coda POV | Corl |
 | Bett Hollis | Alive | — | Saved from a Dun Day 72 | the Tally Stick |
 | Archprelate Foss | Alive, mute with shock | — | Witness at the Close | Corl |
@@ -177,6 +248,7 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 | 28 on | Ink-black nosebleeds | More often toward the Close |
 | 40 | Sword cut across left ribs; heart strain | Collapses; stiff for a week |
 | 47 | Dog bites on both forearms; right wrist torn by the chain staple; bleeding from the eyes | Can't stand Day 48. Bites fester; Rook cleans them Day 54. |
+| 56 | Bitten lower lip | Swollen two days |
 | 61 | Paper cut, right thumb; burns, left hand | — |
 | 73 | Self-cut, left palm; Teller's stab, left side | Goes down bleeding |
 
@@ -187,15 +259,17 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 | **Odo sold the Tallow Cross postern** | Odo; Cazal; Roque (dead YC 306); **Aldo Prest**; the Black Ledger (so Brune and Quarrie); **Tegen** (works it out Day 22, talking to Prest); **Ebbe** (hint Day 28, full truth Day 37); Rook (hears Quarrie read the Ledger, Day 61) |
 | **Wenna was raised on the gate money** | Odo; Hild (never asked); Prest (guessed); Ebbe (Day 37) |
 | **The curse is a House note** | Brune, Quarrie, Vasse (always); Sarrette (Day 9); **Odo and Ebbe (Day 9)** |
-| **The red is the Lender's collection** | Brune, Quarrie, Vasse; **Odo, Ebbe, Sarrette (Day 31)** |
+| **The red is the Lender's collection** | Brune, Quarrie, Vasse; **Odo, Ebbe, Sarrette (Day 30)** |
 | **Killing a pact-holder kills their collateral** | Isaure tells Odo (Day 24); proven the same hour |
 | **Tellers' families are their collateral** | Odo (Day 49, from Quarrie) |
 | **Fulmere is the Scarrow Note's collateral** | Brune, Quarrie; Ebbe (Day 42, from the House notary in Cazal's camp; Quarrie gives his word Day 44); **Odo (Day 49)** |
 | **Rule of Full Payment** | Brune, factors; Sarrette (maxim, Day 9); Perrin; **Odo (Day 57)** |
 | **Rule of Weight** | Brune, factors, Quarrie; Perrin; **Odo (Day 57; sees his own weight Day 61)**; Rook (Day 61) |
-| **Cazal will assume the First Note** | Brune, Cazal, Quarrie; the Margravine; **Odo (Day 31, letter; confirmed Day 32-36)** |
+| **Cazal will assume the First Note** | Brune, Cazal, Quarrie; the Margravine; **Odo (Day 30, letter; confirmed Day 32-36)** |
 | **The Margravine sold Odo** | Odo (Day 41, from Cazal) |
-| **Odo's plan for the Close** | **Nobody.** The reader learns it in ch 39. |
+| **Odo is coming for Lees** | Isaure (Day 23, by touch, and tells no one); Doucette (Day 23, by hound-sense) |
+| **How the Close is ordered** | the House; Cazal; Joris Vos; **Odo (Day 68, from Vos)** |
+| **Odo's plan for the Close** | **Nobody.** The reader learns it in ch 54-55. |
 
 ---
 
@@ -205,17 +279,20 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 
 | Day | Change | Balance |
 |---|---|---|
-| 1 | Paid by Lieven | 3 crowns 14 groats |
+| 1 | Paid by Lieven (3 crowns); drink and Edda Sallis at the Pike's Head | 3 crowns 14 groats |
 | 2-9 | Drink, food | 3 crowns 12 groats |
 | 10 | Pays Lieven for passage | 1 crown 12 groats |
-| 16-21 | Food, a little drink | 1 crown 8 groats |
+| 16-21 | Food; drink and Cass Dyer at Sedgebrook (Day 21) | 1 crown 8 groats |
 | 22 | **Gives it all to Aldo Prest** | nothing |
-| 32-36 | Drinks on credit with a sutler (tally stick) | owes 9 groats, never paid |
+| 32-36 | Brandwine and Griet Doorn on a sutler's tally stick | owes 1 crown 3 groats, never paid |
 | 47 | Takes Quarrie's purse | 30 full crowns |
 | 53 | Pays Rook to be smuggled in | 25 crowns |
-| 54-62 | Room and board at the Tally Stick, drink | 23 crowns |
+| 54-62 | Room and board at the Tally Stick, drink, Nell Tanner (paid double, Day 56) | 23 crowns |
 | 58 | Pays Rook for the cisterns | 13 crowns |
-| 63-72 | Room and board | 12 crowns 14 groats |
+| 63-67 | Room and board | 12 crowns 14 groats |
+| 68 | Refuses Joris Vos's salt-marks | unchanged |
+| 69 | A jug of small beer for Perrin | 12 crowns 12 groats |
+| 70-72 | Bett stops charging him | 12 crowns 12 groats |
 | 73 | Leaves the purse with Bett "for the room" | — |
 
 ### Weapons and gear
@@ -236,7 +313,7 @@ The single reference for dates, who's alive, who knows what, what's in whose han
 | **Wenna's receipt** (*one part of four*) | Cut from her palm Day 4. In Odo's shirt throughout. **Goes down the Well in his fist**, Day 74. |
 | **Hild's receipt** (*two parts of four*) | Left in her palm; buried at Harl. |
 | **Harl writ** (parts three and four) | Sarrette's coat; down Brackenden's well with him, Day 31. |
-| **Brune's letter to Vasse** | Doucette's satchel (Day 24); read Day 31; kept by Odo; left in the Tally Stick room. |
+| **Brune's letter to Vasse** | Doucette's satchel (Day 24); read Day 30; kept by Odo; left in the Tally Stick room. |
 | **Scarrow Note** (original, YC 210) | House archive. Taken by Odo Day 61. Brought to the Close. Dropped on the Undercroft floor. Picked up by Rook Day 74 and **used to light the Tally Stick fire.** |
 | **Quarrie's note** | Burned by Odo in the archive, Day 61. |
 | **Quarrie's head** | Day 47-61, in a sack. |

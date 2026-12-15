@@ -12,6 +12,63 @@ HOW THIS FILE WORKS
 ### 2026-12-15 local — Claude Code
 
 Task:
+- Apply the author's answers to the Phase 3 open questions: chapter length 2,000-4,000 (about 3,000 average), book length 150,000-200,000, explicit violence, sex real and dirty with no love or relationships, and confirmations on the coda, the Quiet Night, Ebbe's death, Wenna's raised body and the title.
+
+Selected agent team:
+- academic-narratologist: restructuring 40 chapters into 56 without padding; new chapters must add incident, cost or causality.
+- academic-psychologist: the sex scenes as appetite (adult, transactional, no romance); the near-reds as escalation.
+
+Changes made:
+- Rebuilt the chapter outline as 56 chapters in four movements of fourteen, with a target length for each (about 175,500 words in all; none under 2,000 or over 4,000). Sixteen new or split chapters (listed in decisions-log B32 and the consistency report).
+- Added four transactional sex scenes (ch 2, 19, 29, 42) and the style guide's "Writing sex" and "Chapter length" rules; tone guide updated.
+- Remapped every chapter reference across the bible to the new numbering. Rebuilt the tracker's day-by-day table; updated coin, injuries, status, and who-knows-what.
+- New minor characters: Edda Sallis, Cobb and Tibb Fenby, Gyth Pymm, Frith Crane, Cass Dyer, Griet Doorn, Nell Tanner, Joris Vos (glossary and supporting cast).
+- Decisions log: A12-A19 (author's answers), B35-B39 (new canon). Curse file: holding-off rule and the two near-reds.
+- Consistency report: author's answers table, restructure notes, three new small open questions.
+- MEMORY.md: chapter-length override, book length, content rules.
+
+Files touched:
+- story-bible/: 00-README.md, 01-premise-and-tone.md, 04-the-bloodline-curse.md, 05-characters/ (all five), 06-locations.md, 07-bestiary.md, 08-plot/ (both), 09-style-guide.md, 10-continuity-tracker.md, 11-glossary-and-naming.md, consistency-report.md, decisions-log.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+# word-target sum over the outline (56 chapters, 175,500 words, 0 outside 2,000-4,000)
+# grep sweep of every chapter reference outside the outline after remapping
+```
+
+Results:
+- Bible matches the 56-chapter structure throughout. No stale chapter references found.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist (lenses)
+- Files reviewed: every file with chapter references; outline against tracker, character files and curse table
+- Issues found and fixed: midpoint letter moved to Day 30 everywhere; Ned Pymm no longer alive in the Fulmere location entry; Duns, bestiary and location chapter lists remapped; the stillness rule extended to cover Odo holding the red off.
+- Issues deferred: three small author questions (number of sex scenes, weakest new chapters, Frith Crane's ending).
+
+Decisions made:
+- Fulmere stays at about 240 people (author left it to the bible).
+- The author's chapter range overrides the repo's no-cap default for this book only; the rule file itself is unchanged.
+
+Known issues:
+- None blocking.
+
+Next recommended steps:
+- Author reviews the new outline and answers the three small questions in story-bible/consistency-report.md.
+- Then write BOOK_BLUEPRINT.md from the bible and get the author's approval before Stage 2.
+
+Notes for next agent:
+- Chapter length for this book is 2,000-4,000 words (MEMORY.md, decisions-log A12). Don't apply the no-cap default.
+- Sex scenes follow the style guide rules exactly: adult, transactional, never an ally, no romance.
+
+Canon mutation check: PASS. Changes follow the author's explicit answers; A1-A11 untouched.
+
+MEMORY.md update: needed — done (chapter length, book length, content rules, title confirmed).
+
+### 2026-12-15 local — Claude Code
+
+Task:
 - Story bible Phases 2 and 3 for "Red Interest" (author chose Pitch 1): build the full bible in `story-bible/`, then run a consistency pass and report.
 
 Selected agent team:

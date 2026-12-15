@@ -6,14 +6,14 @@ The prose target is set by the voice samples in `01-premise-and-tone.md`. This f
 
 ## POV and tense
 
-**Recommendation: close third person, past tense, single POV (Odo), with one exception: the coda (ch 40) in close third on Saul Rook.**
+**Recommendation: close third person, past tense, single POV (Odo), with one exception: the coda (ch 56) in close third on Saul Rook.**
 
 Why:
 - **Close third** puts the reader behind Odo's eyes, which the rage needs: the narrowing, the blackouts, the gaps. The reader only knows what he saw, and learns what he did from the bodies, just as he does.
 - **Third rather than first** keeps a little distance from a man the reader shouldn't fully trust and shouldn't be comfortable inside. First person would make him the narrator of his own story, and he'd lie about Tallow Cross. In third, the prose can show his evasions without becoming them.
 - **Past tense** is the pulp storyteller's tense: forward-driving, confident, good for momentum and for listening to (the author uses text-to-speech).
 - **Single POV** keeps the lone-wolf rule honest. Nobody else's thoughts are available. Allies are opaque until they leave or betray him, which is how he experiences them.
-- **The one break** (ch 40) works because the POV can't go where Odo went. A survivor who couldn't find his body is the right last witness.
+- **The one break** (ch 56) works because the POV can't go where Odo went. A survivor who couldn't find his body is the right last witness.
 
 POV lock: the prose never knows what Odo doesn't. No "little did he know." Other people's feelings appear only as what he can see and hear.
 
@@ -58,6 +58,26 @@ Rules:
 - No war-cry spells. When he screams, it's a scream.
 
 ---
+
+## Chapter length (author's rule)
+
+- **At least 2,000 words, about 3,000 on average, never more than 4,000.** This overrides the repo's default of no minimum and no maximum, for this book only.
+- Lengths should still vary inside the range; the outline's targets run from 2,500 to 4,000. Don't make every chapter 3,000.
+- A chapter that comes in short needs another real beat (aftermath, the road, a conversation that changes something), not padding. A chapter that runs long splits at a turn, and the new chapter gets its own hook.
+- Chapters over about 3,000 words usually hold two or three scenes. Mark a scene break with a blank line and a centered `* * *`, which text-to-speech reads as a pause.
+- Every chapter still ends on its hook.
+
+## Writing sex
+
+The author's rule: **real and dirty. No love, no relationships, no love interest.**
+
+- **Explicit and physical.** Bodies, sweat, drink on the breath, straw, cask-staves, a cold loft. Odo's blunt words, not euphemism and not purple. No "manhood," no "core," no "made love." No fade to black needed.
+- **Never romance.** No one twice. No tenderness he trusts, no partner who changes him, no talk of feelings after. It's appetite and trade, the same hunger as the drink and the red, and it doesn't fill him.
+- **Adult and willing, always.** The women set the price and the terms; they're paid or they trade. Never with an ally (not Tegen, not Bett, not anyone who stays in the story). Sexual violence is never on the page. No minors anywhere near a sex scene.
+- **The women are people.** Each gets a want, a voice and one detail, and her own business going on. They aren't props, and they aren't frightened of him, or if they are, they charge for it.
+- **It has to do something.** Each scene shows appetite or costs something: after the red (ch 2), after the dry march (ch 19), on credit like everything else (ch 29), and the red reaching even there (ch 42).
+- **Keep it in proportion.** A sex scene is a few hundred words to a page or two inside a chapter, not the chapter.
+- **Same prose rules.** Concrete, no named emotions, no AI filler.
 
 ## Writing the drinking
 

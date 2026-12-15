@@ -56,23 +56,55 @@ I reread every file in the bible against `decisions-log.md` and checked names, d
 | Every Locked Decision is present and none were softened | **Pass.** See `decisions-log.md`, items A1-A11 and the section-check table. |
 | No Creative Rule is broken anywhere | **Pass.** No song or sound magic (war-cries are screams). No memory magic: blackouts are ordinary blackouts, and the Ledger records deeds, not memories. No chosen ones or prophecy. No tidy cure; the curse ends only because the line ends. No fireballs. The empire isn't evil and no one is a rebel hero. |
 | The revenge plot and the awakening power are clearly one story | **Pass.** See "How the revenge plot and the power plot fuse" in the plot spine. |
-| His enjoyment of violence is on the page | **Pass.** Ch 1 (laughs), ch 6 (enjoys a sober fight), ch 19 (hacks the dead, laughs), ch 26 (says how much he loves it), ch 39 (wants the red forever). |
+| His enjoyment of violence is on the page | **Pass.** Ch 1 (laughs), ch 9 (enjoys a sober fight), ch 26 (hacks the dead, laughs), ch 36 (says how much he loves it), ch 55 (wants the red forever). Chapter numbers are the 56-chapter outline. |
 | The drinking has a specific cause | **Pass.** Tallow Cross: he sold the postern for forty crowns, sober, and 294 died. |
 | Every ally has a planned exit | **Pass.** See the table at the top of `supporting-cast.md`. |
 | The ending is complete and costly, with no sequel hook | **Pass.** The line ends, the Lender is shut out with no hint it returns, and the empire's fate is left to history, not to a next book. |
-| Names, dates and pact terms agree across every file | **Pass** after the fixes above. |
+| Names, dates and pact terms agree across every file | **Pass** after the fixes above, rechecked after the 56-chapter restructure. |
 | Nothing reads as generic fantasy filler | **Pass**, with one note: the Lean Men and the Drover are background colour. If the book runs long, they're the first things to trim. |
 
 ---
 
+## Author's answers (2026-12-15) and what changed
+
+| # | Question | Answer | What changed in the bible |
+|---|---|---|---|
+| 1 | Chapter length | 2,000 minimum, about 3,000 average, 4,000 maximum | Style guide rule; per-chapter targets in the outline; recorded as A12. Overrides the repo's no-minimum, no-maximum default for this book. |
+| 2 | Book length | 150,000-200,000 words | Outline grown from 40 to **56 chapters, about 175,000 words** (A13, B32-B33). |
+| 3 | Coda POV break | Keep it | No change (A14). |
+| 4 | Scale of the Quiet Night | Right as is | No change (A15). |
+| 5 | Ebbe's death | Keep it | No change (A16). |
+| 6 | How explicit | Explicit violence; sex real and dirty, no love, no relationships, no love interest | Style guide "Writing sex" rules; tone guide; four transactional sex scenes in the outline (A17, B35). |
+| 7 | Fulmere's size | Bible decides | Kept at about 240. New chapter 5 gives the village faces (B36). |
+| 8 | Wenna's raised body | Within the rules | No change (A18). |
+| 9 | Title | *Red Interest* | Confirmed (A19). |
+
+### The 56-chapter restructure
+
+The chapter numbers in "Fixes made" above refer to the old 40-chapter outline. Every file now uses the new numbering.
+
+**New chapters, and what each adds:**
+- **2 The Pike's Head:** the night after the Lode. Drink, Edda Sallis, the long sleep. Establishes appetite.
+- **5 Fulmere:** the village Odo will die for, with faces: the reeve, his boy, Ned Pymm's widow.
+- **8 The Sluice-House:** kin of the reivers he killed on the Lode hold the drove. Costs a day, which is why he's twenty yards short at Harl.
+- **13 Saltey Hithe:** Odo has to ask Lieven for passage. Lieven makes him promise to stay dry, and he breaks it before the Water-Chain.
+- **18 Pit-Dogs:** Odo holds the red off by going still. The trigger starts to drop.
+- **19 Sedgebrook:** the Margravine's army, the House's money in the war, Cass Dyer.
+- **22 Pilgrims:** Odo inside the Grey House the day before the raid. Isaure knows him and lets him go. The girl who gives Ebbe water later becomes the Dun that takes Sarrette.
+- **28 The Dun:** the midpoint split in two: the letter (ch 27), then the decision and Sarrette's death.
+- **31 The Road to the Sedge:** the council of war and the eve of battle. Ebbe chooses to stay with the baggage, which explains where he was at Kettle Ford.
+- **33 The Wrong Bank:** Kettle Ford split across two chapters, as the war-and-combat skill asks for pitched battles.
+- **40 Under the Dead:** the smuggling into Corl gets its own chapter.
+- **42 The Rag Fair:** Corl's underworld, the Tellers' drill, and Nell Tanner. A bitten lip brings up the red, showing it can reach him anywhere.
+- **44 Below:** the cisterns and the Ford-Father's broken face, the old god who was the lid over the deep.
+- **49 Salt-Marks:** Bracke's envoy offers money to stop Cazal signing. Odo refuses ("I've been paid for a gate before") and learns how the Close is ordered.
+- **50 The Last Aumery:** Perrin's first beer. The last kindness in the book.
+- **52 The Doors:** Odo's last day. He climbs all forty-one Moot Steps, past the forty he never lets himself count to.
+
+**Knock-on fixes:** the midpoint letter is now read on Day 30 and the Dun comes on Day 31. Fulmere's location entry no longer has Ned Pymm alive (he went into the mere this autumn). Coin, injuries, who-knows-what, character status, locations, the bestiary, the curse progression table and the glossary are all updated to match. Two near-reds (ch 18, ch 42) are logged in the curse table without spending a numbered episode.
+
 ## Open questions for the author
 
-1. **Chapter length.** This repo's rules say chapter length follows the scene, with no caps. The fantasy-genre skill suggests a maximum of about 1,500 words per chapter. The outline assumes about 2,000 words a chapter and 80,000 words in all. Which do you want?
-2. **Book length.** Is about 80,000 words right? Pulp sword and sorcery often runs shorter (60,000 to 70,000). The outline could lose chapters 13 and 21 without losing a beat.
-3. **The coda.** Chapter 40 is the only chapter not from Odo's point of view. It gives the reader the cost and the news about Fulmere, which Odo can't. Are you happy with one point-of-view break, or would you rather end on Odo going down the well?
-4. **Scale of the Quiet Night.** About 9,000 people die in Corl before Odo closes the note, because he chose revenge over Brune's offer. That is deliberately heavy. Too heavy, or right?
-5. **Ebbe's death.** Odo kills his nephew in a red he chose not to resist. That is the book's low point and the reason he can't simply die afterward. Keep, or soften (for example, Ebbe dies of the pit-dogs while Odo is red and can't help)?
-6. **How explicit.** The style guide sets violence as graphic, with consequences. The outline has no sex scenes, and the style guide doesn't address them. Do you want a rule added either way?
-7. **Fulmere's size.** I set Fulmere at about 240 people. That's the number at stake if Odo dies away from a door. Fine as is?
-8. **Wenna's body.** The Lender offers Odo his daughter back, walking and obedient. This is a raised corpse, not memory magic, and it never happens because he refuses. Confirm this stays inside your rules.
-9. **Title.** "Red Interest" is the working title from the pitch. Keep it?
+1. **Four sex scenes** (ch 2, 19, 29, 42), each with a different woman who appears once. More, fewer, or about right?
+2. **The new chapters.** Any you'd cut or change? The weakest candidates are 40 (Under the Dead) and 49 (Salt-Marks); both work but could fold into their neighbours if the book runs long.
+3. **Frith Crane** is a small loose end that Lieven ties off in the coda (hanged at Hennet). Fine, or would you rather leave the feud open?

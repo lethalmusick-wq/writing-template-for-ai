@@ -81,7 +81,7 @@ What it wants from him, in order of preference:
 2. That he be **collected** on the Scarrow Note at the Close.
 3. Failing that, **foreclosure**: the city, and then everything.
 
-## Its final offer (ch 38-39)
+## Its final offer (ch 54-55)
 
 Speaking through Brune's corpse at the Well-mouth, with foreclosure under way:
 - **Sign the First Note.** Be its debtor. The interest is the red, paid as it's spilled. There will be no Close, no term, no principal. He can kill as much as he wants, forever, and it will all be paid. Nobody will judge it; it will all be balanced.

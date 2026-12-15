@@ -4,17 +4,28 @@ Nine temporary allies, enemies and bystanders. Odo is a lone wolf, so **every al
 
 | Name | Role | Meets Odo | Exit | Type of exit |
 |---|---|---|---|---|
-| Lieven Hellinck | Barge-master, employer | Ch 1, Day 1 | Ch 11-12, Day 15 (cameo ch 40, Day 81) | Walks away |
-| Hild Tey | Sister | Ch 2, Day 3 | Ch 8, Day 8 | Dies (collected) |
-| Ebbe Tey | Nephew | Ch 2, Day 3 | Ch 25 betrays, ch 27 dies, Day 47 | Betrays, then dies by Odo's hand |
-| Hugon Sarrette | Ex-notary, guide to the rules | Ch 6, Day 6 | Ch 20, Day 31 | Dies (walked to a well by a Dun) |
-| Tegen Bryok | Kennick crossbowwoman | Ch 12, Day 16 | Ch 19, Day 28 | Walks away |
-| Margravine Sibille Ancrel | Warlord, employer | Ch 14, Day 21 | Ch 23, Day 40 | Betrays him |
-| Aldo Prest | Survivor of Tallow Cross | Ch 15, Day 22 | Ch 22, Day 37 | Survives to remember him |
-| Saul Rook | The Knacker of Corl | Ch 29, Day 53 | Ch 40, Days 74 and 81 | Survives to remember him (coda POV) |
-| Perrin Aumery | The Grey Emperor | Ch 31, Day 57 | Ch 36, Day 72 | Dies (spent) |
+| Lieven Hellinck | Barge-master, employer | Ch 1, Day 1 | Ch 15-16, Day 15 (cameo ch 56, Day 81) | Walks away |
+| Hild Tey | Sister | Ch 3, Day 3 | Ch 11, Day 8 | Dies (collected) |
+| Ebbe Tey | Nephew | Ch 3, Day 3 | Ch 35 betrays, ch 37 dies, Day 47 | Betrays, then dies by Odo's hand |
+| Hugon Sarrette | Ex-notary, guide to the rules | Ch 9, Day 6 | Ch 28, Day 31 | Dies (walked to a well by a Dun) |
+| Tegen Bryok | Kennick crossbowwoman | Ch 16, Day 16 | Ch 26, Day 28 | Walks away |
+| Margravine Sibille Ancrel | Warlord, employer | Ch 20, Day 21 | Ch 33, Day 40 | Betrays him |
+| Aldo Prest | Survivor of Tallow Cross | Ch 21, Day 22 | Ch 30, Day 37 | Survives to remember him |
+| Saul Rook | The Knacker of Corl | Ch 39, Day 53 | Ch 56, Days 74 and 81 | Survives to remember him (coda POV) |
+| Perrin Aumery | The Grey Emperor | Ch 43, Day 57 | Ch 51, Day 72 | Dies (spent) |
 
-Minor: **Piet**, 14, Lieven's nephew and crew boy (ch 1, 10-11; killed by Odo in the red, Day 13). **Ned Pymm**, old Fulmere eel-man who drew this year's Drowning Lot (mentioned ch 3). **Archprelate Aimery Foss** and **Lord Chamberlain Ancel Thorel** (ch 31, 36-37).
+Minor (one or two chapters each; no arcs, no relationships):
+- **Piet**, 14, Lieven's nephew and crew boy (ch 1, 13-15; killed by Odo in the red, Day 13).
+- **Edda Sallis** (EDD-uh SAL-iss), fen widow who sells herself in the loft of the Pike's Head (ch 2). Hard, unafraid, counts the money first.
+- **Cobb Fenby** (KOB FEN-bee), reeve of Fulmere, and his boy **Tibb** (ch 5). Cobb wants Odo gone to keep the House away from the village.
+- **Gyth Pymm** (GITH PIM), widow of **Ned Pymm**, the old eel-man who drew this autumn's Drowning Lot (ch 5).
+- **Frith Crane** (FRITH KRANE), fen-reiver, brother of one of the seven on the Lode (ch 8). Swears blood-feud; hanged at Hennet for reiving before Day 81 (news in ch 56).
+- **Cass Dyer** (KASS DYE-er), camp follower at Sedgebrook (ch 19).
+- **Griet Doorn** (GREET DORN), Strandish sutler who sells brandwine and herself on the same tally (ch 29).
+- **Nell Tanner** (NEL TAN-er), a woman in a Rag Fair stew (ch 42).
+- **Bett Hollis**, widow who keeps the Tally Stick (ch 41-52, 56).
+- **Joris Vos** (YOR-iss VOSS), Floris Bracke's envoy (ch 49, 53).
+- **Archprelate Aimery Foss** and **Lord Chamberlain Ancel Thorel** (ch 43, 50-53).
 
 ---
 
@@ -27,7 +38,7 @@ Minor: **Piet**, 14, Lieven's nephew and crew boy (ch 1, 10-11; killed by Odo in
 - **Want:** profit, cargo delivered, and his sister's boy Piet taught the trade so the boy can take the barges one day.
 - **How he meets Odo:** hired him for the Lode run (Day 1); the reiver attack shows Lieven what he's hired. He pays Odo off at Gedge's Staithe with 3 crowns and won't meet his eyes.
 - **Later:** takes Odo, Ebbe and Sarrette upriver from Saltey Hithe (Day 12) for money and because Odo saved his cargo once.
-- **Exit (walks away, Day 15):** at the Water-Chain fight (Day 13) Piet dies, cut down by Odo in the red. Lieven doesn't see the blow but finds the boy and the wound. He takes the barge upriver because there's no going back past Corl, puts the three of them ashore at Wethercote, and refuses another mile. He survives and tells the story in every waterside tavern on the Ambry for the rest of his life. On Day 81 (ch 40) his barge is the first up from the Mardle since the Close, and in the Tally Stick he tells the story again and mentions, in passing, that Fulmere is fine and the eels are running.
+- **Exit (walks away, Day 15):** at the Water-Chain fight (Day 13) Piet dies, cut down by Odo in the red. Lieven doesn't see the blow but finds the boy and the wound. He takes the barge upriver because there's no going back past Corl, puts the three of them ashore at Wethercote, and refuses another mile. He survives and tells the story in every waterside tavern on the Ambry for the rest of his life. On Day 81 (ch 56) his barge is the first up from the Mardle since the Close, and in the Tally Stick he tells the story again and mentions, in passing, that Fulmere is fine and the eels are running.
 - **Voice:** brisk, cheerful, money-minded, Strandish idioms. "Salt keeps, Scarrow. So do I. Off my boat."
 
 ---
@@ -82,7 +93,8 @@ Minor: **Piet**, 14, Lieven's nephew and crew boy (ch 1, 10-11; killed by Odo in
 - **Gifts to the plot:**
   - Day 7: what a writ of collection is; collection only at doors and at the turn of the light; Hild will be collected at Harl at dawn tomorrow.
   - Day 9: reads the Harl writ. The curse is a House note, signed by Hobb Scarrow in YC 210. The House holds it, in the person of Factor Agathe Brune. The Close. **"Every door the House uses was opened by the First Note. Everything hangs on Thibaut's paper."** And the House maxim: **"Paid in full is the only door out."**
-  - Day 31: reads Brune's letter from Doucette's satchel to Odo.
+  - Day 30: reads Brune's letter from Doucette's satchel to Odo.
+  - Day 31: tells Odo and Ebbe his own story whole, the night the Dun comes.
 - **Exit (dies, Day 31):** after Lees, wells start to act as doors. On the night of Day 31 at Brackenden, a **Dun** walks out of the dark wearing the body of a girl who died in the Lees default a week before, a girl Odo passed in the hospital corridor, and says his name and the note's terms. He goes with it to the village well without a fight. His last words to Odo are a House joke.
 - **Voice:** educated, precise, drunk, mordant, fond of quoting House maxims and correcting Odo's grammar.
 

@@ -1,9 +1,9 @@
 # Odo Scarrow (protagonist)
 
 **Pronunciation:** OH-doh SKARE-oh
-**Role:** protagonist, POV for chapters 1-39
+**Role:** protagonist, POV for chapters 1-55
 **Arc visibility:** Open (collaborative mode)
-**Status:** alive at the start; goes down the Well at the Close, Day 73-74 (ch 39)
+**Status:** alive at the start; goes down the Well at the Close, Days 73-74 (ch 55)
 
 ---
 
@@ -35,7 +35,7 @@
 
 ## Fighting style and gear
 
-- **Sober:** a canny, ugly fighter. Uses the long axe's reach, hooks with the beard, jabs with the butt, kicks knees, butts with his head, finishes with the gully knife. He's patient for the first exchange, then he commits. He likes it sober too, and that shows on the page (ch 6).
+- **Sober:** a canny, ugly fighter. Uses the long axe's reach, hooks with the beard, jabs with the butt, kicks knees, butts with his head, finishes with the gully knife. He's patient for the first exchange, then he commits. He likes it sober too, and that shows on the page (ch 9).
 - **In the red:** no defense, no tactics, total commitment. Overhead cuts, back-swings, the haft used two-handed like a bar. He laughs.
 - **Weakness:** the long axe is slow to recover and useless in a crowd or a tight room. He's slow on his feet now. Crossbows at range. Nets. Cold water.
 - **Gear on Day 1:** long axe, gully knife, jack, kettle hat, a leather flask, a wool coat, a purse with **3 crowns and 14 groats** (his pay from Lieven Hellinck), a whetstone, flint and steel.
@@ -105,23 +105,23 @@ Sample lines:
 
 ## Lines he won't cross, and the one he will
 
-1. **No Scarrow bargains with any power.** Sworn at 16 on wet ground. **He crosses this at the end** (ch 39): he signs the First Note.
-2. **He won't kill someone for telling the truth about him.** Tested with Aldo Prest (ch 15, ch 22). He holds it.
+1. **No Scarrow bargains with any power.** Sworn at 16 on wet ground. **He crosses this at the end** (ch 55): he signs the First Note.
+2. **He won't kill someone for telling the truth about him.** Tested with Aldo Prest (ch 21, ch 30). He holds it.
 3. **He won't kill a child with his own will.** He holds it, and it's worthless: Tallow Cross killed children by his sale, and Ebbe dies under his axe in a red he can't remember.
 
 ## His relationship with the violence he enjoys
 
 - **He likes it.** In the red, it's the best feeling he has ever had. Sober, he likes being good at it, likes the moment a hard man realizes he's going to lose. He likes being feared.
 - **He knows.** He knows the Kennick word for it. He has seen the faces.
-- **Part of him doesn't want to stop.** The book shows that part on the page every time: the laugh in ch 1, the relish in the sober inn fight in ch 6, the laughing over corpses in ch 19, the deliberate cut of his own palm in ch 38. At the very end, the Lender offers him the red forever, paid and unjudged, and he wants it. Badly. The reader must believe he might say yes.
+- **Part of him doesn't want to stop.** The book shows that part on the page every time: the laugh in ch 1, the appetite he takes upstairs at the Pike's Head in ch 2, the relish in the sober inn fight in ch 9, the laughing over corpses in ch 26, the deliberate cut of his own palm in ch 54. At the very end, the Lender offers him the red forever, paid and unjudged, and he wants it. Badly. The reader must believe he might say yes.
 - **He never makes peace with it.** He never claims it's justified, never claims it's not him. He just stops pretending it isn't.
 
 ## What sober looks like
 
 - Days 1-2: he can't do sober. The shakes start four hours after the last drink.
-- **Forced dry** on the march (ch 13, Days 18-20): shaking hands, sweats, foul temper, sharp ears, nightmares of the postern step. On the third day the world gets painfully clear. He hates it.
-- **In chains** (ch 26, Days 45-47): the worst of it. Seeing things at the edge of the firelight, vomiting, heart racing. He has to make conversation with Ebbe, sober, and it's the most honest he is in the book.
-- **The dry week** (ch 35, Days 63-70): chosen. He stays sober for the Close so he'll be clear when he kills Brune and certain of what he's doing. The prose goes clean and hard. He is frightening sober in a different way: patient.
+- **Forced dry** on the march (ch 17-18, Days 17-20): shaking hands, sweats, foul temper, sharp ears, nightmares of the postern step. On the third day the world gets painfully clear. He hates it.
+- **In chains** (ch 36, Days 45-47): the worst of it. Seeing things at the edge of the firelight, vomiting, heart racing. He has to make conversation with Ebbe, sober, and it's the most honest he is in the book.
+- **The dry week** (ch 48-52, Days 63-73): chosen. He stays sober for the Close so he'll be clear when he kills Brune and certain of what he's doing. The prose goes clean and hard. He is frightening sober in a different way: patient.
 
 ## Small habits and tells
 
@@ -140,13 +140,13 @@ Sample lines:
 
 | Beat | Ch | Day | The choice |
 |---|---|---|---|
-| **Start state** | 1-2 | 1-3 | Drunk, violent, hiding. Hasn't been home in fourteen months. Believes the red is a fen curse and Tallow Cross wasn't really him. |
-| **Challenge** | 3 | 4 | Opens Wenna's grave and cuts out the receipt. Chooses revenge. |
-| **Resistance** | 4-19 | 4-28 | Hunts the House's people, kills sober and red, ignores what the killing does to others. Lets Hild be taken. Kills Isaure sober though she tells him what will happen. |
-| **Midpoint shift** | 20 | 31 | Learns the red is the Lender's collection and that Brune is letting him run because his killing pays her. Revenge is the Lender's work. He chooses to keep going anyway. |
-| **Crisis** | 27 | 47 | Kills Ebbe in the red. The lie fails: the red didn't do it to him, he went red in a camp full of men because he wanted out. |
-| **Dark night** | 28 | 48-50 | Drinks himself near death next to Quarrie's head. Learns that dying outside a door would kill Fulmere. Can't even die. |
-| **Choice** | 31-35 | 57-70 | Learns the Rule of Weight. Sees *Tallow Cross: 294, by sale* in the Ledger. Chooses to go to the Close sober, to kill Brune with a clear head, and to spend everything he did with a clear head as payment. |
-| **End state** | 38-39 | 73-74 | Refuses the red forever. Refuses Wenna's walking body. Signs (crosses his line). Pays in full with his own weight. Goes down. The empire's founding debt is closed with the people of Tallow Cross. |
+| **Start state** | 1-3 | 1-3 | Drunk, violent, hiding. Hasn't been home in fourteen months. Believes the red is a fen curse and Tallow Cross wasn't really him. |
+| **Challenge** | 4 | 4 | Opens Wenna's grave and cuts out the receipt. Chooses revenge. |
+| **Resistance** | 5-26 | 4-28 | Hunts the House's people, kills sober and red, ignores what the killing does to others. Lets Hild be taken. Kills Isaure sober though she tells him what will happen. |
+| **Midpoint shift** | 27-28 | 30-31 | Learns the red is the Lender's collection and that Brune is letting him run because his killing pays her. Revenge is the Lender's work. He chooses to keep going anyway. |
+| **Crisis** | 37 | 47 | Kills Ebbe in the red. The lie fails: the red didn't do it to him, he went red in a camp full of men because he wanted out. |
+| **Dark night** | 38 | 48-50 | Drinks himself near death next to Quarrie's head. Learns that dying outside a door would kill Fulmere. Can't even die. |
+| **Choice** | 43-52 | 57-73 | Learns the Rule of Weight. Sees *Tallow Cross: 294, by sale* in the Ledger. Chooses to go to the Close sober, to kill Brune with a clear head, and to spend everything he did with a clear head as payment. |
+| **End state** | 54-55 | 73-74 | Refuses the red forever. Refuses Wenna's walking body. Signs (crosses his line). Pays in full with his own weight. Goes down. The empire's founding debt is closed with the people of Tallow Cross. |
 
 He gets his revenge. It doesn't make anything better. He pays for a city with the worst thing he ever did, and nobody alive knows it except a knacker who can't find his body.

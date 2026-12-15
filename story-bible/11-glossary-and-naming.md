@@ -26,8 +26,10 @@
 | Jenet Gedge | JEN-et GEDJ |
 | Ned Pymm | NED PIM |
 | Maud Scarrow | MAWD |
-| Cobb Fenby | unused, for drafting |
-| Edda Sallis | unused, for drafting |
+| Cobb Fenby | KOB FEN-bee (reeve of Fulmere; his boy is Tibb, TIB) |
+| Edda Sallis | EDD-uh SAL-iss (the Pike's Head) |
+| Frith Crane | FRITH KRANE (fen-reiver) |
+| Gyth Pymm | GITH PIM (Ned Pymm's widow) |
 
 ## 2. Corlish (imperial heartland and Corl)
 
@@ -51,6 +53,8 @@
 | Saul Rook (commoner) | SAWL ROOK |
 | Bett Hollis (commoner) | BET HOL-iss |
 | Aldo Prest (commoner) | AL-doh PREST |
+| Cass Dyer (commoner) | KASS DYE-er |
+| Nell Tanner (commoner) | NEL TAN-er |
 
 ## 3. Kennick (the Tors)
 
@@ -82,8 +86,8 @@
 | Lieven Hellinck | LEE-ven HEL-ink |
 | Piet | PEET |
 | Floris Bracke | FLOR-iss BRACK-uh |
-| Griet Doorn | GREET DORN |
-| Joris Vos | YOR-iss VOSS |
+| Griet Doorn | GREET DORN (sutler at Sedgebrook) |
+| Joris Vos | YOR-iss VOSS (Bracke's envoy) |
 | Saskia Mertens | SASK-ee-uh MER-tens |
 | Wim Claessen | VIM KLAH-sen |
 | Anke Hellinck | AHN-kuh |
@@ -113,6 +117,7 @@ Pronunciation is given where it isn't obvious.
 | Fulmere | FUL-meer | Hild's fen village. Collateral on the Scarrow Note. |
 | Gedge's Staithe | GEDJ-iz STAYTH | Landing on the Lode where the book opens. |
 | Gibbet and Eel | | Drove inn in the western Mardle. |
+| Sluice-house, the | | Gatehouse controlling the drove crossing on the Harl drove; held by Frith Crane's reivers. |
 | Grevel | GREV-el | Port at the Ambry's mouth; Bracke's city. |
 | Grey House | | Mother Isaure's hospital at Lees. |
 | Harl | HARL | Drowned abbey with a dry well, the Sump. |
@@ -186,7 +191,7 @@ Pronunciation is given where it isn't obvious.
 | Earnest money | A warm coin that turns up unasked; a sign a note is due. |
 | Fasting Man, the | Dead harvest god (once Old Sheaf); Tregannon's power. |
 | First Note | Thibaut's debt of YC 1; the empire's founding loan. |
-| Ford-Father | Corl's old river-god, dead, whose shrine sat over the Wells. |
+| Ford-Father | Corl's old river-god, dead. His broken stone face lies in the cisterns under the Counting House, the lid over the deep that Thibaut's priests broke. |
 | Full payment | The Lender must accept it, at a door. |
 | Grant | What a pact gives. |
 | Hound-sense | Vasse's power to feel a debtor through the ink of a note. |
@@ -255,6 +260,7 @@ Pronunciation is given where it isn't obvious.
 | Mere | Shallow fen lake. |
 | Mere-ale | Thin sour fen ale. |
 | Plague ribbon | Grey cloth tied on a sick house's door. |
+| Stew | A cheap Corl brothel or bathhouse. |
 | Poppy-ale | Ale steeped with poppy; an ague remedy. |
 | Salt-mark | Strandish silver coin; the only trusted money. |
 | Sloe-spirit | Kennick sloe-steeped spirit. |

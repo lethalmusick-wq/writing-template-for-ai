@@ -27,7 +27,7 @@ Hobb understood soon enough. He invented the mere-wife story in YC 211 and told 
 
 ### When Odo learns the truth
 - **Day 9:** Sarrette reads the writ from Harl. The curse is a Counting House note, signed by Hobb. The mere-wife story was a lie.
-- **Day 31 (midpoint):** Brune's letter to Doucette Vasse spells out that the red is the collection, that every kill he makes red pays the Lender, and that she is letting him run because of it.
+- **Day 30 (midpoint):** Brune's letter to Doucette Vasse spells out that the red is the collection, that every kill he makes red pays the Lender, and that she is letting him run because of it.
 
 ---
 
@@ -51,6 +51,7 @@ The threshold drops as the book goes on (see section 6).
 - **First minute or so:** he can still choose targets, recognize faces, and avoid someone he wants to avoid.
 - **After that:** anything that moves within reach is a target. Friends included.
 - **Stillness protects.** Someone who stays utterly still and silent is often passed over. Fen saying: "Don't move. Don't speak. Let him go by."
+- **Holding it off.** Before it takes him, while the trigger is weak (someone else's blood at a distance, a small cut), Odo can sometimes let it pass by turning the fen saying on himself: go utterly still, lock his hands, don't move, don't speak. It worked once in his life before the book. It works once in it (ch 18, Day 19) and never again: from Day 28 the trigger is too strong. Cold water caught in time also stops it before it starts (ch 42).
 - He can't stop by will once he's deep in.
 - He can't use tactics: no cover, no retreat, no orders followed.
 
@@ -131,14 +132,16 @@ The Lender is waking, and the Scarrow note is at term. The red gets worse each t
 | # | Ch | Day | Trigger | Length | Control | Cost and aftermath |
 |---|---|---|---|---|---|---|
 | 1 | 1 | 1 | Reiver's spear in his right thigh (his own blood) | ~3 min | Picks targets for the first minute. Stops short of Lieven's crew boy Piet when the boy freezes. | Right-thigh stab wound that festers. Sleeps 14 hours. Red eyes 2 days. |
-| 2 | 4 | 4 | Doucette Vasse duns him: his old scars split and bleed | under a minute | Little | Kills two hirelings. Knocked into a dyke; the cold water breaks it. Proves the rule. |
-| 3 | 11 | 13 | A bolt graze across his left forearm on the barge at the Water-Chain | ~6 min | First minute only, then a full blackout | Kills five Tellers. **Kills Piet** without knowing it. Lieven is sure. Red eyes 4 days. |
-| — | 17 | 24 | **Ebbe's first red** at Lees, not Odo's | ~8 min | None at all | Ebbe kills two patients and a Margravine soldier. Odo breaks it in a horse trough. |
-| 4 | 19 | 28 | A comrade's blood spraying across his face. **Not his own blood.** | ~10 min | Almost none | Keeps hacking the dead after the fight is over. Laughing. Turns on Tegen, who goes still behind her pavise. Can't close his right hand for a day. First **ink-black nosebleed** (a debtor's sign). |
-| 5 | 23 | 40 | The sight of blood in the press at Kettle Ford. **Blood not on him at all.** | ~15 min | None | Kills four of Cazal's household knights. Collapses on the bank, heart failing. Captured. |
-| 6 | 27 | 47 | A Teller's blood splashing him while he's chained in the wagon | Unknown. Total blackout almost at once. | None | Tears the chain staple out of the wagon bed. Kills six Tellers. Hacks Quarrie apart. **Kills Ebbe**, who has gone red too. Wakes bleeding from the eyes. Can't stand for a day. |
-| 7 | 33 | 61 | A **paper cut** from the edge of a note in the House archive | ~5 min (cut short) | None | Knocks over a lamp; a shelf of notes burns, defaulting them. Rook throws him into the cistern. |
-| 8 | 38 | 73 | **By choice.** He cuts his own palm on Brune's receipt spike to bring it up. | Until the Lender stops it | None, until the Lender wants to talk | Kills Cazal and Tellers at the Well-mouth. The Lender stills the red with a word on paper. Odo learns the red was never his. |
+| 2 | 6 | 4 | Doucette Vasse duns him: his old scars split and bleed | under a minute | Little | Kills two hirelings. Knocked into a dyke; the cold water breaks it. Proves the rule. |
+| 3 | 15 | 13 | A bolt graze across his left forearm on the barge at the Water-Chain | ~6 min | First minute only, then a full blackout | Kills five Tellers. **Kills Piet** without knowing it. Lieven is sure. Red eyes 4 days. |
+| (held) | 18 | 19 | A sentry's blood in the pit-dog attack. **A stranger's blood.** | — | He goes still against a cart wheel and it passes | Nothing, except that the company thinks he hid. The first sign that other people's blood can bring it. |
+| — | 24 | 24 | **Ebbe's first red** at Lees, not Odo's | ~8 min | None at all | Ebbe kills two patients and a Margravine soldier. Odo breaks it in a horse trough. |
+| 4 | 26 | 28 | A comrade's blood spraying across his face. **Not his own blood.** | ~10 min | Almost none | Keeps hacking the dead after the fight is over. Laughing. Turns on Tegen, who goes still behind her pavise. Can't close his right hand for a day. First **ink-black nosebleed** (a debtor's sign). |
+| 5 | 32-33 | 40 | The sight of blood in the press at Kettle Ford. **Blood not on him at all.** | ~15 min | None | Kills four of Cazal's household knights. Collapses on the bank, heart failing. Captured. |
+| 6 | 37 | 47 | A Teller's blood splashing him while he's chained in the wagon | Unknown. Total blackout almost at once. | None | Tears the chain staple out of the wagon bed. Kills six Tellers. Hacks Quarrie apart. **Kills Ebbe**, who has gone red too. Wakes bleeding from the eyes. Can't stand for a day. |
+| (near) | 42 | 56 | **A bitten lip** in a Rag Fair stew, during sex | seconds | He throws the woman off, goes rigid, and gets his head into a rain-butt | Broken by water before it takes him. Nowhere is safe from it now. |
+| 7 | 46 | 61 | A **paper cut** from the edge of a note in the House archive | ~5 min (cut short) | None | Knocks over a lamp; a shelf of notes burns, defaulting them. Rook throws him into the cistern. |
+| 8 | 54 | 73 | **By choice.** He cuts his own palm on Brune's receipt spike to bring it up. | Until the Lender stops it | None, until the Lender wants to talk | Kills Cazal and Tellers at the Well-mouth. The Lender stills the red with a word on paper. Odo learns the red was never his. |
 
 Between episodes the worsening also shows in:
 - **Ink-black nosebleeds** from Day 28 on, more often as the Close nears.

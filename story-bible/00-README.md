@@ -74,3 +74,4 @@
 |---|---|
 | `../planning/story-bible-prompt.md` | The original brief. |
 | `../planning/phase1-premise-pitches.md` | The three Phase 1 pitches. "Red Interest" was chosen. |
+| `../BOOK_BLUEPRINT.md` | The Stage 1 drafting plan built from this bible (full spoilers). If the two disagree, this bible wins. |

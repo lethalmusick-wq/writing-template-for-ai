@@ -12,6 +12,65 @@ HOW THIS FILE WORKS
 ### 2026-12-15 local — Claude Code
 
 Task:
+- Generate `BOOK_BLUEPRINT.md` (Stage 1) from the completed story bible.
+
+Selected agent team:
+- academic-narratologist: structure, turning points, escalation, pacing risks.
+- academic-psychologist: character wants, needs, wounds and arcs; content handling.
+- marketing-narrative-consistency-auditor: chapter continuity notes and the dual-clue ledger against the continuity tracker.
+
+Changes made:
+- BOOK_BLUEPRINT.md: replaced the placeholder with the full blueprint: §1-§12 per book_generator_prompt.md, all 56 chapters in §6 (Day, place, target length, scale, purpose, entry → exit, beats, continuity, dual surface, risk), a 28-item dual-clue ledger, and the author-approval checklist.
+- story-bible/00-README.md: links the blueprint.
+- MEMORY.md: blueprint status set to "awaiting author approval."
+
+Files touched:
+- BOOK_BLUEPRINT.md
+- story-bible/00-README.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+# sum of the 56 chapter targets; check every §8 cross-reference has a ledger row; grep for model names
+```
+
+Results:
+- 56 chapters, 175,500 target words, every chapter 2,500-4,000 (inside the author's 2,000-4,000 rule).
+- All 28 §8 references in §6 resolve to ledger rows.
+- No model identifiers in the file.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor (as lenses).
+- Files reviewed: BOOK_BLUEPRINT.md against SPOILERS-chapter-outline.md, SPOILERS-plot-spine.md, 05-characters/, 09-style-guide.md, 10-continuity-tracker.md.
+- Issues found and fixed: a wrong ledger number on ch 18; an invented line about the title on ch 54 (removed); Isaure's clue reworded to match the bible (she knows him by what he owes; no debt-sight).
+- Issues deferred: none.
+
+Decisions made:
+- Trim size 6 x 9 in (about 560-620 pages).
+- Suggested epigraph: the House maxim "Paid in full is the only door out." (author may replace).
+- Part dividers part-1.md to part-4.md titled after the four movements.
+- No map, glossary or appendices in the book by default.
+
+Known issues:
+- None. The blueprint needs author approval before Stage 2.
+
+Next recommended steps:
+- Author reviews and approves BOOK_BLUEPRINT.md (or asks for changes).
+- On approval: Stage 2, ch 1, following §12 (one chapter per session, gates in §10).
+
+Notes for next agent:
+- The bible is the source of truth; the blueprint condenses it. If they disagree, fix both.
+- Chapter length 2,000-4,000 is the author's override for this book only.
+- Read the voice samples in 01-premise-and-tone.md before drafting anything.
+
+Canon mutation check: PASS. No canon changed; the blueprint restates the bible. New production choices (trim size, epigraph suggestion, part file titles) are not story canon.
+
+MEMORY.md update: needed — done (blueprint status).
+
+### 2026-12-15 local — Claude Code
+
+Task:
 - Record the author's answers to the last three open questions.
 
 Selected agent team:

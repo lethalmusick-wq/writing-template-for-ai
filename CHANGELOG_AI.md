@@ -12,6 +12,58 @@ HOW THIS FILE WORKS
 ### 2026-12-15 local — Claude Code
 
 Task:
+- Story bible Phases 2 and 3 for "Red Interest" (author chose Pitch 1): build the full bible in `story-bible/`, then run a consistency pass and report.
+
+Selected agent team:
+- academic-narratologist: structure (Seven Point plot, Tragic Story Circle for Odo), chapter outline, fusing the revenge and power plots.
+- academic-psychologist: Odo's drinking, enjoyment of violence and lone-wolf exits; credibility of each ally's betrayal or departure.
+
+Changes made:
+- Wrote the whole bible: README, decisions log, premise and tone (with three voice samples), six world files, sorcery and pacts, the bloodline curse, five character files, locations, bestiary, plot spine, 40-chapter outline, style guide, continuity tracker, glossary and naming.
+- Phase 3: reread every file and fixed 23 inconsistencies (listed in `story-bible/consistency-report.md`). Ran the brief's Quality Bar.
+- Updated MEMORY.md with the title, status and key decisions.
+
+Files touched:
+- story-bible/ (all files new): 00-README.md, decisions-log.md, consistency-report.md, 01-premise-and-tone.md, 02-world/*.md (6), 03-sorcery-and-pacts.md, 04-the-bloodline-curse.md, 05-characters/*.md (5), 06-locations.md, 07-bestiary.md, 08-plot/SPOILERS-plot-spine.md, 08-plot/SPOILERS-chapter-outline.md, 09-style-guide.md, 10-continuity-tracker.md, 11-glossary-and-naming.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+# grep and python checks across story-bible/ for names, numbers, banned words and drafting leftovers
+```
+
+Results:
+- Bible complete. About 53,000 words across 23 files. Quality Bar passes after fixes.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist (lenses)
+- Files reviewed: every file in story-bible/ against decisions-log.md, the Locked Decisions and the Creative Rules
+- Issues found and fixed: 23 (distances, the long axe's whereabouts, troop numbers, coin arithmetic, who-knows-what, coda timing, dates). See consistency-report.md.
+- Issues deferred: the author's open questions (chapter length, book length, coda POV break, the scale of the Quiet Night, Ebbe's death, how explicit, Fulmere's size, Wenna's raised body, title).
+
+Decisions made:
+- All canon recorded in story-bible/decisions-log.md (A1-A11 author-locked, B1-B34 core canon).
+
+Known issues:
+- Chapter-length conflict: the repo rule says no caps; the fantasy-genre skill suggests 1,500 words at most. The outline assumes about 2,000. Waits on the author.
+
+Next recommended steps:
+- Author reviews the bible (start at story-bible/00-README.md) and answers the open questions in story-bible/consistency-report.md.
+- Then write BOOK_BLUEPRINT.md from the bible and the chapter outline, and get the author's approval before Stage 2.
+
+Notes for next agent:
+- decisions-log.md wins over every other file. The 08-plot files, character files, curse file and tracker hold spoilers.
+- No manuscript prose yet beyond the three voice samples in 01-premise-and-tone.md.
+- Add any new term to 11-glossary-and-naming.md before using it in prose.
+
+Canon mutation check: PASS. New canon created in story-bible/ from the author's chosen pitch; no existing canon changed.
+
+MEMORY.md update: needed — done (title, bible status, key decisions).
+
+### 2026-12-15 local — Claude Code
+
+Task:
 - Story bible Phase 1: present three distinct premise pitches for the author's mature sword & sorcery standalone, then stop for the author's choice.
 
 Selected agent team:

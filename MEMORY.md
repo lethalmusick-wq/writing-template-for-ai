@@ -50,9 +50,14 @@ This is a two-stage book-writing project.
 
 ## Active project
 
-- **Title:** TBD (Phase 1 pitches in `planning/phase1-premise-pitches.md`: Red Interest / Mauger's Teeth / Slackwater)
-- **Genre:** Sword & sorcery (dark, mature), standalone
-- **Blueprint status:** Not started. Story bible Phase 1 done, awaiting the author's pitch choice
+- **Title:** Red Interest (working title; author chose Pitch 1)
+- **Genre:** Sword & sorcery (dark, mature), standalone, no sequel hook
+- **Story bible:** complete in `story-bible/` (Phases 1-3 done). Start at `story-bible/00-README.md`. `story-bible/decisions-log.md` is the canon authority; `story-bible/consistency-report.md` lists open questions for the author.
+- **Blueprint status:** Not started. Waits on the author's review of the bible and answers to the open questions.
 - **Stage 2 status:** Not started
-- **Known decisions:** [Record major creative and structural decisions as they are made]
+- **Known decisions:**
+  - Odo Scarrow (b. YC 267, 44) hunts Factor Agathe Brune of the Counting House, who collected his daughter Wenna on the Scarrow Note (signed YC 210). The red is the Lender's interest. Rule of Weight: only deliberate, clear-headed acts count toward a life's weight; red kills don't.
+  - Story runs Day 1 to the Close (Day 73) of YC 311, with a coda on Days 74 and 81. 40 chapters in four movements, about 80,000 words planned.
+  - Close third, past tense, single POV (Odo) except the chapter 40 coda (Saul Rook).
+  - Ending: Odo kills Brune sober, signs the First Note and pays it in full with himself. Every door shuts. Fulmere is spared. About 9,000 die in Corl first.
 - **Public template repository:** https://github.com/hottweelz/writing-template-for-ai

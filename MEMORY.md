@@ -8,7 +8,7 @@ Chronological handoffs live in `CHANGELOG_AI.md` — do not duplicate them here.
 
 ## What this project is
 
-[Describe the book: genre, premise, target audience, publishing goal]
+Mature sword & sorcery standalone novel for adult readers. Pulp-classic tone over a dark, gritty, collapsing late-medieval empire. Protagonist is a morally ambiguous berserker with a worsening cursed bloodline, a drinking problem rooted in something he did, and a revenge engine fused to an awakening pact-power. Full brief and locked decisions: `planning/story-bible-prompt.md`.
 
 ---
 
@@ -41,15 +41,18 @@ This is a two-stage book-writing project.
 
 ## Author preferences
 
-[Document author preferences here as they are established during the project. Examples: tone, content boundaries, commit workflow, sensitivity requirements, preferred chapter length, etc.]
+- The author's Locked Decisions and Creative Rules in `planning/story-bible-prompt.md` are binding; that brief wins over skills where they conflict.
+- Hard limits include: no song/sound magic, no memory magic (flag first if ever needed), no chosen ones or prophecies, no cheap redemption, no tidy curse cure, no generic fantasy names, no modern slang or therapy-speak, no casual magic, no evil-empire-vs-rebels setup.
+- Process: Phase 1 pitches → author chooses → Phase 2 builds `story-bible/` file by file → Phase 3 consistency pass and report.
+- Answer first, explanation after.
 
 ---
 
 ## Active project
 
-- **Title:** [Working title]
-- **Genre:** [Genre]
-- **Blueprint status:** [Not started / In progress / Approved]
-- **Stage 2 status:** [Not started / In progress — ch01 through chNN drafted]
+- **Title:** TBD (Phase 1 pitches in `planning/phase1-premise-pitches.md`: Red Interest / Mauger's Teeth / Slackwater)
+- **Genre:** Sword & sorcery (dark, mature), standalone
+- **Blueprint status:** Not started. Story bible Phase 1 done, awaiting the author's pitch choice
+- **Stage 2 status:** Not started
 - **Known decisions:** [Record major creative and structural decisions as they are made]
 - **Public template repository:** https://github.com/hottweelz/writing-template-for-ai

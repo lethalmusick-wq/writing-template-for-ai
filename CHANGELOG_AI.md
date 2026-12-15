@@ -9,6 +9,58 @@ HOW THIS FILE WORKS
   replace [DATE]/[TIME]/[Tool name] with real values (date format: YYYY-MM-DD HH:MM, e.g. 2026-03-14 16:20).
 - The full handoff template (with the Editorial pass and Canon mutation check blocks) lives in AGENTS.md.
 -->
+### 2026-12-15 local — Claude Code
+
+Task:
+- Story bible Phase 1: present three distinct premise pitches for the author's mature sword & sorcery standalone, then stop for the author's choice.
+
+Selected agent team:
+- academic-narratologist: making the revenge plot and the power plot one spine in each pitch, with distinct ending shapes.
+- academic-psychologist: credibility of the berserker's drinking (rooted in a sober act) and his enjoyment of violence; sensitivity lens on violence and death.
+
+Changes made:
+- Saved the author's brief to `planning/story-bible-prompt.md`.
+- Wrote three pitches to `planning/phase1-premise-pitches.md`: Red Interest, Mauger's Teeth, Slackwater.
+- Filled in MEMORY.md project description, author preferences and active project status.
+
+Files touched:
+- planning/story-bible-prompt.md (new)
+- planning/phase1-premise-pitches.md (new)
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+# none (planning only)
+```
+
+Results:
+- Three pitches ready. Each ties the curse to the pacts differently: (1) the curse is a pact debt, (2) no link, (3) the power wants the rage.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist (lenses)
+- Files reviewed: planning/phase1-premise-pitches.md against the Locked Decisions and Creative Rules
+- Issues found and fixed: Pitch 3 ending reworked so the curse never turns into a blessing (rage returns as a cost, not a world-saving gift).
+- Issues deferred: none
+
+Decisions made:
+- None binding. All names and concepts in the pitches are provisional until the author chooses.
+
+Known issues:
+- None.
+
+Next recommended steps:
+- Author chooses a pitch (or a combination or redirect). Then Phase 2: load the worldbuilding-bible, fantasy-genre, character-arcs, story-structures and war-and-combat skills and build `story-bible/` file by file with a running decisions log.
+
+Notes for next agent:
+- Do not start Phase 2 until the author picks. Do not draft manuscript prose; only the voice samples in 01-premise-and-tone.md are allowed.
+
+Canon mutation check: PASS — no canon exists yet.
+
+MEMORY.md update: needed — done (project description and author preferences recorded).
+
+---
+
 ### 2026-06-29 12:21 local — Gemini 3.5 Flash
 
 Task:

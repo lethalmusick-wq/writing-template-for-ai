@@ -12,6 +12,67 @@ HOW THIS FILE WORKS
 ### 2026-12-17 local — Claude Code
 
 Task:
+- Draft Chapter 3, "Fen-fire."
+
+Selected agent team:
+- writing-fractal-scene-architect: circuit from a drunk on the road with three lines in his shirt → home, at a door that doesn't open for him at once.
+- writing-character-hierarchy: Odo dominant; Hild and Ebbe enter at the door (tier 2-3); the alehouse girl and drovers as background.
+- writing-prose-suppression: banned-word, hedge and em-dash sweep.
+- marketing-book-co-author: drafting (voice sample 2 used as written, set in the drove-side alehouse).
+- Editorial: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor.
+
+Changes made:
+- manuscript/chapters/ch03.md: Chapter 3 drafted (2,515 words).
+- manuscript/manifest.md: ch03.md added.
+- MEMORY.md: progress.
+
+Files touched:
+- manuscript/chapters/ch03.md
+- manuscript/manifest.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+wc -w manuscript/chapters/ch03.md   # 2515
+# grep sweep for banned words, hedges and em dashes (one em dash, in the heading only)
+```
+
+Results:
+- Inside the 2,000-4,000 rule (target ~2,500). One `###` heading. Two scene breaks.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor (as lenses).
+- Files reviewed: ch03.md against BOOK_BLUEPRINT.md §6 ch 3, the outline, the style guide, the continuity tracker, the Fulmere location entry.
+- Issues found and fixed: "every coin in the empire" had the Weigher's scales (salt-marks aren't Crown coin; now "every Crown coin"); two "nearly" hedges.
+- Issues deferred: none.
+
+Decisions made:
+- Coin design: the Crown side shows a crown; the Weigher side a hand holding scales.
+- Odo's understanding of "posted" on Day 2: the House collects debtors and lays them on the Moot Steps unmarked; he can't see how an eleven-year-old could owe anything (sets up ch 4 and ch 12).
+- One memory of Wenna, held still: fourteen months ago, ten years old, she didn't run to meet him, asked "Is that the one you kill people with?" and lifted the axe haft. He left early the next morning. (Wenna at nine with blood on her teeth is saved for ch 36.)
+- Fulmere has about forty houses. Hild's boat is missing from the staithe (she sold it to bring Wenna home; ch 4 tells it).
+- Odo sleeps in the alehouse lean-to with a donkey; the drove-side alehouse has no name, only a bush on a pole.
+- The wound turns on Day 3: swollen, pus; he pours fen-fire in it. Fever by afternoon. Flask dry mid-afternoon Day 3.
+
+Known issues:
+- None.
+
+Next recommended steps:
+- Draft ch 4, "One Part of Four" (Day 4 dawn; ~3,500; Plot turn 1: Hild tells it, "you're always late," the grave, the receipt; ends on "She asked for all Hobb's blood, Odo. That's you. That's my boy.").
+
+Notes for next agent:
+- Odo arrives at Fulmere after dark on Day 3, feverish, thigh infected, dry since mid-afternoon, red eyes. Hild has lowered the spear a foot, not all the way. Ebbe has a gully knife and a yellow-green bruise around a half-shut left eye.
+- Hild hasn't spoken beyond nothing yet; Odo has said only "Hild."
+- Style guide: Hild tells Odo to stop drinking once in the book, in four words. Not used yet.
+
+Canon mutation check: PASS. No canon changed.
+
+MEMORY.md update: needed — done (progress).
+
+### 2026-12-17 local — Claude Code
+
+Task:
 - Draft Chapter 2, "The Pike's Head."
 
 Selected agent team:

@@ -9,6 +9,66 @@ HOW THIS FILE WORKS
   replace [DATE]/[TIME]/[Tool name] with real values (date format: YYYY-MM-DD HH:MM, e.g. 2026-03-14 16:20).
 - The full handoff template (with the Editorial pass and Canon mutation check blocks) lives in AGENTS.md.
 -->
+### 2026-12-17 local — Claude Code
+
+Task:
+- Draft Chapter 2, "The Pike's Head."
+
+Selected agent team:
+- writing-fractal-scene-architect: circuit from a feared man with an empty hunger → a man who has slept off the red and holds the news.
+- writing-character-hierarchy: Odo dominant; Edda Sallis tier 4 (want, voice, one detail: the burn and the bitten coins); the alewife, the carter and the bargemen as background.
+- writing-prose-suppression: banned-word, hedge and em-dash sweep.
+- marketing-book-co-author: drafting.
+- Editorial: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor.
+
+Changes made:
+- manuscript/chapters/ch02.md: Chapter 2 drafted (2,648 words).
+- manuscript/manifest.md: ch02.md added.
+- MEMORY.md: progress.
+
+Files touched:
+- manuscript/chapters/ch02.md
+- manuscript/manifest.md
+- MEMORY.md
+- CHANGELOG_AI.md
+
+Commands/tests run:
+```bash
+wc -w manuscript/chapters/ch02.md   # 2648
+# grep sweep for banned words, hedges and em dashes (one em dash, in the heading only)
+```
+
+Results:
+- Inside the 2,000-4,000 rule (target ~2,500). One `###` heading. Three scene breaks.
+
+Editorial pass:
+- Agents used: academic-narratologist, academic-psychologist, marketing-narrative-consistency-auditor (as lenses).
+- Files reviewed: ch02.md against BOOK_BLUEPRINT.md §6 ch 2, the outline, the style guide (Writing sex, drinking), the continuity tracker.
+- Issues found and fixed: the red's length said "a minute and a half" (ch 1 and the curse track say about three minutes); a "nearly" hedge; an unneeded scene break inside one continuous evening.
+- Sex scene checked against the style guide: adult, paid, her terms ("Boots off. Not the mouth. And mind my hair."), explicit and blunt, nothing tender, about a page, and it fills nothing. She isn't afraid of him and gets her own business (a dead husband who drank, a house, the coin-biting).
+- Issues deferred: none.
+
+Decisions made:
+- Edda Sallis: about Odo's age, burn scar on the back of her left hand from an eel-smoking rack, a widow whose drinking husband drowned in the Lode; she charges four groats.
+- The church's word for the red, "wrath-weight," appears in an old man's mouth (canon in factions-and-powers.md). Odo's father's hanging is mentioned as alehouse talk.
+- A bargeman's half-heard word "like *cross*" comes near Tallow Cross and Odo drinks it away (style guide: every drinking scene comes near the gate and turns away).
+- Odo reads, slowly, one word at a time. Hild can't write; the Hennet assayer's clerk wrote the message at a bit a line.
+- The carter took two groats from Hild and gets two from Odo (balance 3 crowns 12 groats, matching the tracker for Days 2-9).
+
+Known issues:
+- None.
+
+Next recommended steps:
+- Draft ch 3, "Fen-fire" (Days 2-3; ~2,500; the drove-side alehouse with the groat and the count to forty; voice sample 2 is the target; ends on Ebbe's question at Hild's door).
+
+Notes for next agent:
+- Odo leaves the Pike's Head on Day 2 in the afternoon. Thigh hot and stiff, starting to go bad; gout in the left toe; red eyes still. 3 crowns 12 groats.
+- Ch 2 deliberately didn't use the groat-turning or the count to forty; they belong to ch 3.
+
+Canon mutation check: PASS. No canon changed.
+
+MEMORY.md update: needed — done (progress).
+
 ### 2026-12-15 local — Claude Code
 
 Task:

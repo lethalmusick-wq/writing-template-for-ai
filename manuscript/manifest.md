@@ -13,6 +13,7 @@ manuscript/front/03-dedication.md
 manuscript/front/04-epigraph.md
 manuscript/chapters/part-1.md
 manuscript/chapters/ch01.md
+manuscript/chapters/ch02.md
 ```
 
 <!-- Add chapters here as they are drafted, in order -->
